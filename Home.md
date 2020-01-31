@@ -7,7 +7,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Add-reference-for-your-project">Add reference for your project</a>
 
 #### Data objects
-- MochaTable
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaTable">MochaTable</a>
 - MochaColumn
 - MochaRow
 - MochaData
