@@ -2,11 +2,11 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 
 <br>
 
-#### Getting started
+### Getting started
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/NuGet-package-installing">NuGet package installing</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Add-reference-for-your-project">Add reference for your project</a>
 
-#### Data modeling
+### Data modeling
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaTable">MochaTable</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaColumn">MochaColumn</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaRow">MochaRow</a>
@@ -14,12 +14,12 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaSector">MochaSector</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaDatabase">MochaDatabase</a>
 
-#### Querys
+### Querys
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaQ">MochaQ</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaQuery">MochaQuery<a/>
 - LINQ
 
-#### MochaScript
+### MochaScript
 - MochaScriptDebugger
 - Important keywords
 - Variables
