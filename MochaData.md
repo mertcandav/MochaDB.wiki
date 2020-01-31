@@ -2,7 +2,7 @@ Represents a single data in a column. Keeps the data as "object".<br>
 It is an object to use in code.
 
 
-#### Examples
+### Examples
 
 Creates a data with "Mertcan" value in "String" data type.
 ```C#
