@@ -1,7 +1,7 @@
 It represents a single sector in the database.
 It is an object to use in code.
 
-#### Examples
+### Examples
 
 Creates a new sector and sets its name as "MySector".
 ```C#
