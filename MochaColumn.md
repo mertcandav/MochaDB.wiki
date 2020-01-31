@@ -21,6 +21,6 @@ NameColumn.AddData("Emirhan");
 <br>
 
 Deletes "Emirhan" data.
-```
+```C#
 NameColumn.Remove("Emirhan");
 ```
