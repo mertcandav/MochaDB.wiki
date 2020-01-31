@@ -1,7 +1,7 @@
 Represents a table in the database. It consists of columns and rows.
 It is an object to use in code.
 
-#### Examples
+### Examples
 
 Creates an empty table named "Personels".
 ```C#
