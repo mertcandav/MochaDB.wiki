@@ -26,3 +26,6 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - Conditions
 - Functions
 - Compiler events
+
+### Other
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Warnings">Warnings</a>
