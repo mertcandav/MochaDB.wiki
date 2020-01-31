@@ -1,0 +1,1 @@
+<strong>Release and NuGet packages are renewed at a certain interval. It may be faulty as it is getting older and contains serious defects and these may have been corrected with new updates. For the latest version, it is always recommended to get the DLL file from the source project, even download the project and compile it once.</strong>
