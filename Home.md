@@ -10,7 +10,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaTable">MochaTable</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaColumn">MochaColumn</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaRow">MochaRow</a>
-- MochaData
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaData">MochaData</a>
 - MochaSector
 
 #### Data modeling
