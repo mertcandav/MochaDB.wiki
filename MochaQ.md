@@ -1,0 +1,220 @@
+MochaQ can be called an inquiry language that you can use for simple and basic operations.
+
+### Commands
+
+#### Special
+Commands that let you do certain things in the query.
+<table border="1">
+    <tr>
+       <td><strong>BREAKQUERY</strong></td>
+       <td width="100%">No matter where it is used in the query, the query will not work at all.</td>
+    </tr>
+</table>
+
+#### Run
+Commands that can be run only. they are not commands that return values.
+<table border="1">
+    <tr>
+       <td><strong>RESETMOCHA</strong></td>
+       <td width="100%">Reset the database.</td>
+    </tr>
+    <tr>
+       <td><strong>RESETTABLES</strong></td>
+       <td width="100%">Reset the all tables.</td>
+    </tr>
+    <tr>
+       <td><strong>RESETTABLE</strong>:TableName</td>
+       <td width="100%">Reset the table.</td>
+    </tr>
+    <tr>
+       <td><strong>CREATEMOCHA</strong>:FullPath</td>
+       <td width="100%">Create new MochaDB in directory.</td>
+    </tr>
+    <tr>
+       <td><strong>SETPASSWORD</strong>:Passoword</td>
+       <td width="100%">Set password of database.</td>
+    </tr>
+    <tr>
+       <td><strong>SETDESCRIPTION</strong>:Description</td>
+       <td width="100%">Set description of database.</td>
+    </tr>
+    <tr>
+       <td><strong>DELETETABLE</strong>:TableName</td>
+       <td width="100%">Delete the table.</td>
+    </tr>
+    <tr>
+       <td><strong>DELETESECTOR</strong>:SectorName</td>
+       <td width="100%">Delete the sector.</td>
+    </tr>
+    <tr>
+       <td><strong>DELETECOLUMN</strong>:TableName:ColumnName</td>
+       <td width="100%">Delete the column.</td>
+    </tr>
+    <tr>
+       <td><strong>DELETEROW</strong>:TableName:RowIndex</td>
+       <td width="100%">Delete the row.</td>
+    </tr>
+    <tr>
+       <td><strong>CREATEMOCHA</strong>:DirectoryPath:Name</td>
+       <td width="100%">Create new MochaDB in directory.</td>
+    </tr>
+    <tr>
+       <td><strong>RENAMETABLE</strong>:TableName:NewName</td>
+       <td width="100%">Rename the table.</td>
+    </tr>
+    <tr>
+       <td><strong>RENAMECOLUMN</strong>:TableName:ColumnName:NewName</td>
+       <td width="100%">Rename the column.</td>
+    </tr>
+    <tr>
+       <td><strong>RENAMESECTOR</strong>:SectorName:NewName</td>
+       <td width="100%">Rename the sector.</td>
+    </tr>
+    <tr>
+       <td><strong>CREATETABLE</strong>:Name</td>
+       <td width="100%">Create new table.</td>
+    </tr>
+    <tr>
+       <td><strong>SETSECTORDATA</strong>:SectorName:NewData</td>
+       <td width="100%">Set the sector data.</td>
+    </tr>
+    <tr>
+       <td><strong>SETSECTORDESCRIPTION</strong>:SectorName:NewDescription</td>
+       <td width="100%">Set the sector description.</td>
+    </tr>
+    <tr>
+       <td><strong>ADDSECTOR</strong>:Name:Data:Description</td>
+       <td width="100%">Add new sector.</td>
+    </tr>
+    <tr>
+       <td><strong>CREATECOLUMN</strong>:TableName:Name</td>
+       <td width="100%">Create column in table.</td>
+    </tr>
+    <tr>
+       <td><strong>SETCOLUMNDESCRIPTION</strong>:TableName:ColumnName:Description</td>
+       <td width="100%">Set the column description.</td>
+    </tr>
+    <tr>
+       <td><strong>UPDATEFIRSTDATA</strong>:TableName:ColumnName:NewData</td>
+       <td width="100%">Update first data in column.</td>
+    </tr>
+    <tr>
+       <td><strong>UPDATELASTDATA</strong>:TableName:ColumnName:NewData</td>
+       <td width="100%">Update last data in column.</td>
+    </tr>
+    <tr>
+       <td><strong>UPDATEDATA</strong>:TableName:ColumnName:DataIndex:NewData</td>
+       <td width="100%">Update data in column by index.</td>
+    </tr>
+</table>
+
+<br>
+
+#### GetRun
+They are commands that return a value. They are returned as "object", Dynamic commands are not executed.
+<table border="1">
+    <tr>
+       <td><strong>GETPASSWORD</strong></td>
+       <td width="100%">Return password of database.</td>
+    </tr>
+    <tr>
+       <td><strong>GETDESCRIPTION</strong></td>
+       <td width="100%">Return description of database.</td>
+    </tr>
+    <tr>
+       <td><strong>GETTABLES</strong></td>
+       <td width="100%">Return all tables in database.</td>
+    </tr>
+    <tr>
+       <td><strong>GETDATAS</strong></td>
+       <td width="100%">Return all datas in database.</td>
+    </tr>
+    <tr>
+       <td><strong>TABLECOUNT</strong></td>
+       <td width="100%">Return table count in database.</td>
+    </tr>
+    <tr>
+       <td><strong>GETFIRSTCOLUMN_NAME</strong>:TableName</td>
+       <td width="100%">Return first table name in database.</td>
+    </tr>
+    <tr>
+       <td><strong>GETTABLE</strong>:TableName</td>
+       <td width="100%">Return table by name.</td>
+    </tr>
+    <tr>
+       <td><strong>GETCOLUMNS</strong>:TableName</td>
+       <td width="100%">Return all column in table.</td>
+    </tr>
+    <tr>
+       <td><strong>GETDATAS</strong>:TableName</td>
+       <td width="100%">Return all datas in table.</td>
+    </tr>
+    <tr>
+       <td><strong>GETROWS</strong>:TableName</td>
+       <td width="100%">Return all rows in table.</td>
+    </tr>
+    <tr>
+       <td><strong>COLUMNCOUNT</strong>:TableName</td>
+       <td width="100%">Return column count in table.</td>
+    </tr>
+    <tr>
+       <td><strong>DATACOUNT</strong>:TableName</td>
+       <td width="100%">Return data count in table.</td>
+    </tr>
+    <tr>
+       <td><strong>ROWCOUNT</strong>:TableName</td>
+       <td width="100%">Return row count in table.</td>
+    </tr>
+    <tr>
+       <td><strong>EXISTSTABLE</strong>:TableName</td>
+       <td width="100%">Return true if table exists but return false if table not exists.</td>
+    </tr>
+    <tr>
+       <td><strong><strong>EXISTSSECTOR</strong>:SectorName</td>
+       <td width="100%">Return true if sector exists but return false if sector not exists.</td>
+    </tr>
+    <tr>
+       <td><strong>GETSECTORDATA</strong>:SectorName</td>
+       <td width="100%">Return data of sector.</td>
+    </tr>
+    <tr>
+       <td><strong>GETSECTORDESCRIPTION</strong>:SectorName</td>
+       <td width="100%">Return description of sector.</td>
+    </tr>
+    <tr>
+       <td><strong>DATACOUNT</strong>:TableName:ColumnName</td>
+       <td width="100%">Return data count of column.</td>
+    </tr>
+    <tr>
+       <td><strong>GETCOLUMN</strong>:TableName:ColumnName</td>
+       <td width="100%">Return row.</td>
+    </tr>
+    <tr>
+       <td><strong>EXISTSCOLUMN</strong>:TableName:ColumnName</td>
+       <td width="100%">Return true if column exists in table but return false if column not exists in table.</td>
+    </tr>
+    <tr>
+       <td><strong>EXISTSDATA</strong>:TableName:ColumnName:Data</td>
+       <td width="100%">Return true if data exists in table but return false if data not exists in table.</td>
+    </tr>
+    <tr>
+       <td><strong>GETDATAS</strong>:TableName:ColumnName</td>
+       <td width="100%">Return datas in column.</td>
+    </tr>
+    <tr>
+       <td><strong>GETCOLUMNDESCRIPTION</strong>:TableName:ColumnName</td>
+       <td width="100%">Return column description.</td>
+    </tr>
+</table>
+
+<br>
+
+#### Dynamic
+More functional commands without simplicity.<br>
+If the value is to be returned, it returns but if not, it returns "null". Either way, it returns.
+<table border="1">
+    <tr>
+       <td><strong>SELECT</strong> ColumnName,ColumnName0... <strong>FROM</strong> TableName</td>
+       <td width="55.7%">Get the table with specific columns.</td>
+    </tr>
+</table>
