@@ -16,7 +16,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 
 #### Querys
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaQ">MochaQ</a>
-- MochaQuery
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaQuery">MochaQuery<a/>
 - LINQ
 
 #### MochaScript
