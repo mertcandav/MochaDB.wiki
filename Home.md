@@ -8,7 +8,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 
 #### Data objects
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaTable">MochaTable</a>
-- MochaColumn
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaColumn">MochaColumn</a>
 - MochaRow
 - MochaData
 - MochaSector
