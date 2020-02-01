@@ -40,7 +40,7 @@ MochaDatabase db = new MochaDatabase("path","password");
         <td width="100%">Returns the description of the database.</td>
     </tr>
     <tr>
-        <td>GetDescription(string)</td>
+        <td>SetDescription(string)</td>
         <td width="100%">Sets the description of the database.</td>
     </tr>
     <tr>
@@ -78,7 +78,7 @@ MochaDatabase db = new MochaDatabase("path","password");
         <td width="100%">Get description of sector by name.</td>
     </tr>
     <tr>
-        <td>GetSectorDescription(string,string)</td>
+        <td>SetSectorDescription(string,string)</td>
         <td width="100%">Set description of sector by name.</td>
     </tr>
     <tr>
