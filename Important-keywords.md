@@ -16,6 +16,10 @@
         <td width="100%">Specifies a function.</td>
     </tr>
     <tr>
+        <td><strong>compilerevent</strong></td>
+        <td width="100%">Specifies a compiler event.</td>
+    </tr>
+    <tr>
         <td><strong>echo</strong></td>
         <td width="100%">Sends an echo of type "object".</td>
     </tr>
