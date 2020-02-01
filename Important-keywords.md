@@ -27,6 +27,10 @@
         <td><strong>delete</strong></td>
         <td width="100%">Deletes the specified variable, if any.</td>
     </tr>
+    <tr>
+        <td><strong>nil</strong></td>
+        <td width="100%">Specifies a null content.</td>
+    </tr>
 </table>
 
 <br>
