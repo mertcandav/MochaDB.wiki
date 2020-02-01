@@ -23,7 +23,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MohaScriptDebugger">MochaScriptDebugger</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Important-keywords">Important keywords</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Variables">Variables</a>
-- Conditions
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Conditions">Conditions</a>
 - Functions
 - Compiler events
 
