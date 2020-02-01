@@ -36,3 +36,8 @@
         <td width="100%">True or False.</td>
     </tr>
 </table>
+
+<br>
+
+Once a variable is defined, it becomes available in the entire code.<br>
+It is assigned globally regardless of which code block.
