@@ -19,7 +19,8 @@ If the error is at a point where the code is not executed, you will not be aware
 
 If there is a sector in the following code block, "Sector is exists!" Echo is given. If not, "Sector is not exists!" Echo is given. However, since both cases are met, the "else" block will never work and therefore you cannot get the "Example code" echo. Likewise, if there was an error in the code, it would not interrupt debugging. This can be an otherwise unreachable else block or a function that is never called.
 ```
-func Main() {
+func Main() 
+{
     Boolean state = EXISTSSECTOR:Password
     if state == True
     {
