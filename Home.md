@@ -21,7 +21,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 
 ### MochaScript
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MohaScriptDebugger">MochaScriptDebugger</a>
-- Important keywords
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Important-keywords">Important keywords</a>
 - Variables
 - Conditions
 - Functions
