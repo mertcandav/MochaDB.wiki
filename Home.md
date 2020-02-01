@@ -25,7 +25,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Variables">Variables</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Conditions">Conditions</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Functions">Functions</a>
-- Compiler events
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Compiler-Events">Compiler events</a>
 
 ### Other
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Warnings">Warnings</a>
