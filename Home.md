@@ -20,7 +20,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/LINQ">LINQ</a>
 
 ### MochaScript
-- MochaScriptDebugger
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MohaScriptDebugger">MochaScriptDebugger</a>
 - Important keywords
 - Variables
 - Conditions
