@@ -41,3 +41,18 @@
 
 Once a variable is defined, it becomes available in the entire code.<br>
 It is assigned globally regardless of which code block.
+
+<br>
+
+There should be spaces when defining variables.<br>
+True:
+```
+Boolean x = True
+```
+
+<br>
+
+False:
+```
+Boolean x=True
+```
