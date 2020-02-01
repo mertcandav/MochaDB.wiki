@@ -12,6 +12,10 @@
         <td width="100%">Indicates that script functions have end, the codes that follow are not considered.</td>
     </tr>
     <tr>
+        <td><strong>func</strong></td>
+        <td width="100%">Specifies a function.</td>
+    </tr>
+    <tr>
         <td><strong>delete</strong></td>
         <td width="100%">Deletes the specified variable, if any.</td>
     </tr>
