@@ -1,2 +1,31 @@
 <table border="1">
+    <tr>
+        <td><strong>Provider</strong></td>
+        <td width="100%">Indicates a MochaDB connection.</td>
+    </tr>
+    <tr>
+        <td><strong>Begin</strong></td>
+        <td width="100%">Indicates that script functions have started.</td>
+    </tr>
+    <tr>
+        <td><strong>Final</strong></td>
+        <td width="100%">Indicates that script functions have end, the codes that follow are not considered.</td>
+    </tr>
+    <tr>
+        <td><strong>delete</strong></td>
+        <td width="100%">Deletes the specified variable, if any.</td>
+    </tr>
 </table>
+
+<br>
+
+No code that follows the "final" keyword will be executed.<br>
+When you try to call the "EchoAuthor" function in the code below, you will get an error that there is no such function.
+```
+Final
+
+func EchoAuthor()
+{
+    echo "Mertcan Davulcu"
+}
+```
