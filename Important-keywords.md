@@ -25,7 +25,7 @@
     </tr>
     <tr>
         <td><strong>delete</strong></td>
-        <td width="100%">Deletes the specified variable, if any.</td>
+        <td width="100%">Deletes from memory the specified variable.</td>
     </tr>
     <tr>
         <td><strong>nil</strong></td>
