@@ -17,15 +17,15 @@ It requires you to have the Mocha Database object, but remember, the "Query" pro
 ### Favorite Functions
 <table border="1">
     <tr>
-        <td>Run()</td>
+        <td><strong>Run()</strong></td>
         <td width="100%">Runs the active MochaQ query. Even if there is an incoming value, it will not return. For "Run" MochaQ commands.</td>
     </tr>
     <tr>
-        <td>GetRun()</td>
+        <td><strong>GetRun()</strong></td>
         <td width="100%">Runs the active MochaQ query. Returns the incoming value. For "GetRun" MochaQ commands.</td>
     </tr>
     <tr>
-        <td>Dynamic()</td>
+        <td><strong>Dynamic()</strong></td>
         <td width="100%">If the value is returned, it returns the function and performs the function; if not, it just performs the function. For "Dynamic" MochaQ commands.</td>
     </tr>
 </table>
