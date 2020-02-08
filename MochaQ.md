@@ -39,20 +39,20 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Set description of database.</td>
     </tr>
     <tr>
-       <td><strong>DELETETABLE</strong>:TableName</td>
-       <td width="100%">Delete the table.</td>
+       <td><strong>REMOVETABLE</strong>:TableName</td>
+       <td width="100%">Remove the table.</td>
     </tr>
     <tr>
-       <td><strong>DELETESECTOR</strong>:SectorName</td>
-       <td width="100%">Delete the sector.</td>
+       <td><strong>REMOVESECTOR</strong>:SectorName</td>
+       <td width="100%">Remove the sector.</td>
     </tr>
     <tr>
-       <td><strong>DELETECOLUMN</strong>:TableName:ColumnName</td>
-       <td width="100%">Delete the column.</td>
+       <td><strong>REMOVECOLUMN</strong>:TableName:ColumnName</td>
+       <td width="100%">Remove the column.</td>
     </tr>
     <tr>
-       <td><strong>DELETEROW</strong>:TableName:RowIndex</td>
-       <td width="100%">Delete the row.</td>
+       <td><strong>REMOVEROW</strong>:TableName:RowIndex</td>
+       <td width="100%">Remove the row.</td>
     </tr>
     <tr>
        <td><strong>CREATEMOCHA</strong>:DirectoryPath:Name</td>
