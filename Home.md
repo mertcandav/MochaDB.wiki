@@ -12,6 +12,8 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaRow">MochaRow</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaData">MochaData</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaSector">MochaSector</a>
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaStackItem">MochaStackItem</a>
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaStack">MochaStack</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaDatabase">MochaDatabase</a>
 
 ### Querys
