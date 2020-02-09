@@ -106,6 +106,34 @@ Commands that can be run only. they are not commands that return values.
        <td><strong>UPDATEDATA</strong>:TableName:ColumnName:DataIndex:NewData</td>
        <td width="100%">Update data in column by index.</td>
     </tr>
+    <tr>
+       <td><strong>CREATESTACK</strong>:Name</td>
+       <td width="100%">Add new empty stack.</td>
+    </tr>
+    <tr>
+       <td><strong>REMOVESTACK</strong>:Name</td>
+       <td width="100%">Remove stack by name.</td>
+    </tr>
+    <tr>
+       <td><strong>RENAMESTACK</strong>:Name:NewName</td>
+       <td width="100%">Rename stack.</td>
+    </tr>
+    <tr>
+       <td><strong>CREATESTACKITEM</strong>:StackName:ItemName:Path</td>
+       <td width="100%">Add new empty stack item.</td>
+    </tr>
+    <tr>
+       <td><strong>REMOVESTACKITEM</strong>:StackName:Path</td>
+       <td width="100%">Remove stack item.</td>
+    </tr>
+    <tr>
+       <td><strong>SETVALUESTACKITEM</strong>:StackName:Value:Path</td>
+       <td width="100%">Set value of stack item.</td>
+    </tr>
+    <tr>
+       <td><strong>SETDESCRIPTIONSTACKITEM</strong>:StackName:Description:Path</td>
+       <td width="100%">Set description of stack item.</td>
+    </tr>
 </table>
 
 <br>
@@ -170,7 +198,7 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td width="100%">Return true if table exists but return false if table not exists.</td>
     </tr>
     <tr>
-       <td><strong><strong>EXISTSSECTOR</strong>:SectorName</td>
+       <td><strong>EXISTSSECTOR</strong>:SectorName</td>
        <td width="100%">Return true if sector exists but return false if sector not exists.</td>
     </tr>
     <tr>
@@ -204,6 +232,26 @@ They are commands that return a value. They are returned as "object", Dynamic co
     <tr>
        <td><strong>GETCOLUMNDESCRIPTION</strong>:TableName:ColumnName</td>
        <td width="100%">Return column description.</td>
+    </tr>
+    <tr>
+       <td><strong>GETSECTOR</strong>:Name</td>
+       <td width="100%">Get sector by name.</td>
+    </tr>
+    <tr>
+       <td><strong>EXISTSTACK</strong>:Name</td>
+       <td width="100%">Return true if stack exists but return false if stack not exists.</td>
+    </tr>
+    <tr>
+       <td><strong>EXISTSSTACKITEM</strong>:StackName:Path</td>
+       <td width="100%">Returns whether there is a stack item with the specified path.</td>
+    </tr>
+    <tr>
+       <td><strong>GETVALUESTACKITEM</strong>:StackName:Path</td>
+       <td width="100%">Return value of stack item.</td>
+    </tr>
+    <tr>
+       <td><strong>GETDESCRIPTIONSTACKITEM</strong>:StackName:Path</td>
+       <td width="100%">Return description of stack item.</td>
     </tr>
 </table>
 
