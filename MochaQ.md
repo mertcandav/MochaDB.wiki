@@ -134,6 +134,18 @@ Commands that can be run only. they are not commands that return values.
        <td><strong>SETDESCRIPTIONSTACKITEM</strong>:StackName:Description:Path</td>
        <td width="100%">Set description of stack item.</td>
     </tr>
+    <tr>
+       <td><strong>CLEARSECTORS</strong></td>
+       <td width="100%">Remove all sectors.</td>
+    </tr>
+    <tr>
+       <td><strong>CLEARSTACKS</strong></td>
+       <td width="100%">Remove all stacks.</td>
+    </tr>
+    <tr>
+       <td><strong>CLEARTABLES</strong></td>
+       <td width="100%">Remove all tables.</td>
+    </tr>
 </table>
 
 <br>
