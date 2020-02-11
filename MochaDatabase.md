@@ -97,76 +97,40 @@ db.Disconnect(); // For close connection.
 #### Stacks
 <table border="1">
     <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
+        <td><strong>AddStack(MochaStack)</strong></td>
+        <td width="100%">Add stack.</td>
     </tr>
     <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
+        <td><strong>RemoveStack(string)</strong></td>
+        <td width="100%">Remove stack by name.</td>
     </tr>
     <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
+        <td><strong>GetStack(string)</strong></td>
+        <td width="100%">Return stack by name.</td>
     </tr>
     <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
+        <td><strong>GetStacks()</strong></td>
+        <td width="100%">Get all stacks in database.</td>
     </tr>
     <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
+        <td><strong>ExistsStack(string)</strong></td>
+        <td width="100%">Returns whether there is a stack with the specified name.</td>
     </tr>
     <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
+        <td><strong>AddStackItem(string,string,MochaStackItem)</strong></td>
+        <td width="100%">Add stack item.</td>
     </tr>
     <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
+        <td><strong>RemoveStackItem(string,string)</strong></td>
+        <td width="100%">Remove stack item.</td>
     </tr>
     <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
+        <td><strong>SetValueStackItem(string,string,string)</strong></td>
+        <td width="100%">Set value of stack item.</td>
     </tr>
     <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
-    </tr>
-    <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
-    </tr>
-    <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
-    </tr>
-    <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
-    </tr>
-    <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
-    </tr>
-    <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
-    </tr>
-    <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
-    </tr>
-    <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
-    </tr>
-    <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
-    </tr>
-    <tr>
-        <td><strong></strong></td>
-        <td width="100%"></td>
+        <td><strong>GetValueStackItem(string,string)</strong></td>
+        <td width="100%">Get value of stack item.</td>
     </tr>
 </table>
 
