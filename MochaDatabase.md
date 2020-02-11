@@ -1,17 +1,26 @@
 MochaDatabase, MochaDB accesses database files and offers the ability to manage them.<br>
 It provides easy management with the help of functions.<br>
-The file it is linked to cannot be used until it is disconnected. "Dispose()" must be called to disconnect.<br>
 It is an object to use in code.
 
 ### Examples
-It connects to the MochaDB database in the file path.
+Use connection string to connect to the MochaDB database.
 ```C#
-MochaDatabase db = new MochaDatabase("path");
+MochaDatabase db = new MochaDatabase("connection string");
 ```
 
-However, if there is password protection, you will get Exception. You should create the password so that it is correct;
+<br>
+
+Connect only by specifying the file path and password.
 ```C#
 MochaDatabase db = new MochaDatabase("path","password");
+```
+
+<br>
+
+Trying to take any action with the connection closed will result in an error. The connection must be open during the operations.
+```C#
+db.Connect(); // For open connection.
+db.Disconnect(); // For close connection.
 ```
 
 <br>
@@ -20,35 +29,27 @@ MochaDatabase db = new MochaDatabase("path","password");
 #### General
 <table border="1">
     <tr>
-        <td>CheckMochaDB()</td>
-        <td width="100%">Checks the suitability and robustness of the MochaDB database.</td>
-    </tr>
-    <tr>
-        <td>ExistsElement()</td>
-        <td width="100%">Checks for the presence of the element. Example path: MyTable/MyColumn</td>
-    </tr>
-    <tr>
-        <td>GetPassword()</td>
+        <td><strong>GetPassword()</strong></td>
         <td width="100%">Returns the password of the MochaDB database.</td>
     </tr>
     <tr>
-        <td>SetPassword(string)</td>
+        <td><strong>SetPassword(string)</strong></td>
         <td width="100%">Sets the MochaDB Database password.</td>
     </tr>
     <tr>
-        <td>GetDescription()</td>
+        <td><strong>GetDescription()</strong></td>
         <td width="100%">Returns the description of the database.</td>
     </tr>
     <tr>
-        <td>SetDescription(string)</td>
+        <td><strong>SetDescription(string)</strong></td>
         <td width="100%">Sets the description of the database.</td>
     </tr>
     <tr>
-        <td>Reset()</td>
+        <td><strong>Reset()</strong></td>
         <td width="100%">MochaDB checks the existence of the database file and if not creates a new file. ALL DATA IS LOST!</td>
     </tr>
     <tr>
-        <td>GetXML()</td>
+        <td><strong>GetXML()</strong></td>
         <td width="100%">Return xml schema of database.</td>
     </tr>
 </table>
@@ -58,36 +59,114 @@ MochaDatabase db = new MochaDatabase("path","password");
 #### Sectors
 <table border="1">
     <tr>
-        <td>AddSector(MochaSector)</td>
+        <td><strong>AddSector(MochaSector)</strong></td>
         <td width="100%">Add sector.</td>
     </tr>
     <tr>
-        <td>RemoveSector(string)</td>
+        <td><strong>RemoveSector(string)</strong></td>
         <td width="100%">Remove sector by name.</td>
     </tr>
     <tr>
-        <td>GetSectorData(string)</td>
+        <td><strong>GetSectorData(string)</strong></td>
         <td width="100%">Return data of sector by name.</td>
     </tr>
     <tr>
-        <td>SetSectorData(string,string)</td>
+        <td><strong>SetSectorData(string,string)</strong></td>
         <td width="100%">Set data of sector by name.</td>
     </tr>
     <tr>
-        <td>GetSectorDescription(string)</td>
+        <td><strong>GetSectorDescription(string)</strong></td>
         <td width="100%">Get description of sector by name.</td>
     </tr>
     <tr>
-        <td>SetSectorDescription(string,string)</td>
+        <td><strong>SetSectorDescription(string,string)</strong></td>
         <td width="100%">Set description of sector by name.</td>
     </tr>
     <tr>
-        <td>GetSectors()</td>
+        <td><strong>GetSectors()</strong></td>
         <td width="100%">Return sectors in database.</td>
     </tr>
     <tr>
-        <td>ExistsSectors(string)</td>
+        <td><strong>ExistsSectors(string)</strong></td>
         <td width="100%">Returns whether there is a sector with the specified name.</td>
+    </tr>
+</table>
+
+<br>
+
+#### Stacks
+<table border="1">
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
+    </tr>
+    <tr>
+        <td><strong></strong></td>
+        <td width="100%"></td>
     </tr>
 </table>
 
@@ -96,27 +175,27 @@ MochaDatabase db = new MochaDatabase("path","password");
 #### Tables
 <table border="1">
     <tr>
-        <td>AddTable(MochaTable)</td>
+        <td><strong>AddTable(MochaTable)</strong></td>
         <td width="100%">Add table.</td>
     </tr>
     <tr>
-        <td>RemoveTable(string)</td>
+        <td><strong>RemoveTable(string)</strong></td>
         <td width="100%">Remove table by name.</td>
     </tr>
     <tr>
-        <td>RemoveTable(string)</td>
+        <td><strong>RemoveTable(string)</strong></td>
         <td width="100%">Remove table by name.</td>
     </tr>
     <tr>
-        <td>GetTable(string)</td>
+        <td><strong>GetTable(string)</strong></td>
         <td width="100%">Return table by name.</td>
     </tr>
     <tr>
-        <td>GetTables()</td>
+        <td><strong>GetTables()</strong></td>
         <td width="100%">Return tables in database.</td>
     </tr>
     <tr>
-        <td>ExistsTable(string)</td>
+        <td><strong>ExistsTable(string)</strong></td>
         <td width="100%">Returns whether there is a table with the specified name.</td>
     </tr>
 </table>
@@ -126,23 +205,23 @@ MochaDatabase db = new MochaDatabase("path","password");
 #### Columns
 <table border="1">
     <tr>
-        <td>AddColumn(string,MochaColumn)</td>
+        <td><strong>AddColumn(string,MochaColumn)</strong></td>
         <td width="100%">Add colum in table.</td>
     </tr>
     <tr>
-        <td>RemoveColumn(string,string)</td>
+        <td><strong>RemoveColumn(string,string)</strong></td>
         <td width="100%">Remove column from table by name.</td>
     </tr>
     <tr>
-        <td>RemoveColumn(string,string)</td>
+        <td><strong>RemoveColumn(string,string)</strong></td>
         <td width="100%">Remove column from table by name.</td>
     </tr>
     <tr>
-        <td>GetColumns(string)</td>
+        <td><strong>GetColumns(string)</strong></td>
         <td width="100%">Return columns in table by name.</td>
     </tr>
     <tr>
-        <td>ExistsColumn(string,string)</td>
+        <td><strong>ExistsColumn(string,string)</strong></td>
         <td width="100%">Returns whether there is a column with the specified name.</td>
     </tr>
 </table>
@@ -152,19 +231,19 @@ MochaDatabase db = new MochaDatabase("path","password");
 #### Rows
 <table border="1">
     <tr>
-        <td>AddRow(string,MochaRow)</td>
+        <td><strong>AddRow(string,MochaRow)</strong></td>
         <td width="100%">Add row in table.</td>
     </tr>
     <tr>
-        <td>RemoveRow(string,int)</td>
+        <td><strong>RemoveRow(string,int)</strong></td>
         <td width="100%">Remove row from table by index.</td>
     </tr>
     <tr>
-        <td>GetRow(string,int)</td>
+        <td><strong>GetRow(string,int)</strong></td>
         <td width="100%">Return row from table by index.</td>
     </tr>
     <tr>
-        <td>GetRows(string)</td>
+        <td><strong>GetRows(string)</strong></td>
         <td width="100%">Return rows from table.</td>
     </tr>
 </table>
@@ -174,19 +253,19 @@ MochaDatabase db = new MochaDatabase("path","password");
 #### Datas
 <table border="1">
     <tr>
-        <td>AddData(string,string,MochaData)</td>
+        <td><strong>AddData(string,string,MochaData)</strong></td>
         <td width="100%">Add data.</td>
     </tr>
     <tr>
-        <td>UpdateData(string,string,int,object)</td>
+        <td><strong>UpdateData(string,string,int,object)</strong></td>
         <td width="100%">Update data by index.</td>
     </tr>
     <tr>
-        <td>GetData(string,string,int)</td>
+        <td><strong>GetData(string,string,int)</strong></td>
         <td width="100%">Return data by index.</td>
     </tr>
     <tr>
-        <td>GetDatas(string,string)</td>
+        <td><strong>GetDatas(string,string)</strong></td>
         <td width="100%">Return datas in column from table by name.</td>
     </tr>
 </table>
