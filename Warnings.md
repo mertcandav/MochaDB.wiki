@@ -1,1 +1,9 @@
-<strong>Release and NuGet packages are renewed at a certain interval. It may be faulty as it is getting older and contains serious defects and these may have been corrected with new updates. For the latest version, it is always recommended to get the DLL file from the source project, even download the project and compile it once.</strong>
+<strong>
+
+Version and NuGet packages are renewed periodically. As it ages, it may contain serious flaws compared to new versions, it may be faulty, its performance may be low, but these may have been corrected with new updates. For the latest version, you have to download the source project and compile it once and get the DLL.
+
+<br>
+
+Since MochaDB is newly developed, it can undergo many changes (including method, feature names). So if you get an error when you upgrade from the old version to the new version, review the changes.
+
+</strong>
