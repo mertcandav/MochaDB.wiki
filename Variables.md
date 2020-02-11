@@ -41,3 +41,10 @@
 
 Once a variable is defined, it becomes available in the entire code.<br>
 It is assigned globally regardless of which code block.
+
+### Examples
+
+```GO
+String MyName = "Mertcan"
+Integer MyAge = 18
+```
