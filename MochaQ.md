@@ -111,6 +111,10 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Update last data in column.</td>
     </tr>
     <tr>
+       <td><strong>ADDDATA</strong>:TableName:ColumnName:Data</td>
+       <td width="100%">Add new data.</td>
+    </tr>
+    <tr>
        <td><strong>UPDATEDATA</strong>:TableName:ColumnName:DataIndex:NewData</td>
        <td width="100%">Update data in column by index.</td>
     </tr>
