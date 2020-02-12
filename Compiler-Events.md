@@ -28,8 +28,8 @@ Compiler events can address your search for extra functionality and your desire 
 ### Example
 
 ```
-compilerevent OnEcho()
+compilerevent OnStartDebug()
 {
-    echo "Echo has been sent!"
+    echo "Debugging is start!!"
 }
 ```
