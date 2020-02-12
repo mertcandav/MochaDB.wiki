@@ -83,6 +83,10 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Set the sector description.</td>
     </tr>
     <tr>
+       <td><strong>SETTABLEDESCRIPTION:</strong>TableName:Description</td>
+       <td width="100%">Set the table description.</td>
+    </tr>
+    <tr>
        <td><strong>ADDSECTOR</strong>:Name:Data:Description</td>
        <td width="100%">Add new sector.</td>
     </tr>
