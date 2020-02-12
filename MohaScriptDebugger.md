@@ -12,12 +12,12 @@ MochaScriptDebugger debugger = new MochaScriptDebugger("path");
 <br>
 
 ## Compile the MochaScript code.
-While debugging MochaScript codes, they are handled by C # code and executed at the same time. If there is more than one error, the first error encountered will interrupt the situation with Exception.<br>
+While debugging MochaScript codes, they are handled by C# code and executed at the same time. If there is more than one error, the first error encountered will interrupt the situation with Exception.<br>
 If the error is at a point where the code is not executed, you will not be aware of the error.
 
 <br>
 
-If there is a sector in the following code block, "Sector is exists!" Echo is given. If not, "Sector is not exists!" Echo is given. However, since both cases are met, the "else" block will never work and therefore you cannot get the "Example code" echo. Likewise, if there was an error in the code, it would not interrupt debugging. This can be an otherwise unreachable else block or a function that is never called.
+If there is a sector in the following code block, "Sector is exists!" Echo is given. If not, "Sector is not exists!" Echo is given. However, since both cases are met, the "else" block will never work and therefore you cannot get the "Example code" echo. Likewise, if there was an error in the code, it would not interrupt debugging. This can be an otherwise unreachable else block or a function that is never called. Variables cannot be used in queries, yet.
 ```
 func Main() 
 {
