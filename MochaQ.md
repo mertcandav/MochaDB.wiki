@@ -67,6 +67,10 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Rename the column.</td>
     </tr>
     <tr>
+       <td><strong>SETCOLUMNDATATYPE</strong>:TableName:ColumnName:DataTypeName</td>
+       <td width="100%">Set the column datatype by name..</td>
+    </tr>
+    <tr>
        <td><strong>RENAMESECTOR</strong>:SectorName:NewName</td>
        <td width="100%">Rename the sector.</td>
     </tr>
