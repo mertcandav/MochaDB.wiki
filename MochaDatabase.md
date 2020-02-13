@@ -125,11 +125,11 @@ db.Disconnect(); // For close connection.
         <td width="100%">Remove stack item.</td>
     </tr>
     <tr>
-        <td><strong>SetValueStackItem(string,string,string)</strong></td>
+        <td><strong>SetStackItemValue(string,string,string)</strong></td>
         <td width="100%">Set value of stack item.</td>
     </tr>
     <tr>
-        <td><strong>GetValueStackItem(string,string)</strong></td>
+        <td><strong>GetStackItemValue(string,string)</strong></td>
         <td width="100%">Get value of stack item.</td>
     </tr>
 </table>
