@@ -123,6 +123,10 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Add new empty stack.</td>
     </tr>
     <tr>
+       <td><strong>SETSTACKDESCRIPTION</strong>:StackName:Description</td>
+       <td width="100%">Set description of stack by name.</td>
+    </tr>
+    <tr>
        <td><strong>REMOVESTACK</strong>:Name</td>
        <td width="100%">Remove stack by name.</td>
     </tr>
@@ -139,11 +143,11 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Remove stack item.</td>
     </tr>
     <tr>
-       <td><strong>SETVALUESTACKITEM</strong>:StackName:Value:Path</td>
+       <td><strong>SETSTACKITEMVALUE</strong>:StackName:Value:Path</td>
        <td width="100%">Set value of stack item.</td>
     </tr>
     <tr>
-       <td><strong>SETDESCRIPTIONSTACKITEM</strong>:StackName:Description:Path</td>
+       <td><strong>SETSTACKITEMDESCRIPTION</strong>:StackName:Description:Path</td>
        <td width="100%">Set description of stack item.</td>
     </tr>
     <tr>
@@ -270,11 +274,15 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td width="100%">Returns whether there is a stack item with the specified path.</td>
     </tr>
     <tr>
-       <td><strong>GETVALUESTACKITEM</strong>:StackName:Path</td>
+       <td><strong>GETSTACKITEMVALUE</strong>:StackName:Path</td>
        <td width="100%">Return value of stack item.</td>
     </tr>
     <tr>
-       <td><strong>GETDESCRIPTIONSTACKITEM</strong>:StackName:Path</td>
+       <td><strong>GETSTACKDESCRIPTION</strong>:StackName:Description</td>
+       <td width="100%">Return description of stack by name.</td>
+    </tr>
+    <tr>
+       <td><strong>GETSTACKITEMDESCRIPTION</strong>:StackName:Path</td>
        <td width="100%">Return description of stack item.</td>
     </tr>
 </table>
