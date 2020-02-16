@@ -4,7 +4,7 @@ The database must be set as the base and the MochaDatabase must be connected to 
 ### Examples
 Creates a new MochaQuery and creates a MochaDatabase and adds a reference.
 ```C#
-MochaQuery query = new MochaQuery(new MochaDatabase("path"));
+MochaQuery query = new MochaQuery(new MochaDatabase("path=.\\mydb.mochadb"));
 ```
 <br>
 
