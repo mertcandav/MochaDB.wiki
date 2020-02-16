@@ -2,7 +2,7 @@
 
 It takes the first letter of their name "M".
 ```C#
-MochaDatabase db = new MochaDatabase("path");
+MochaDatabase db = new MochaDatabase("path=.\\mydb.mochadb");
 var datas =
     from value in db.GetDatas("Personels","Name")
     where value.ToString()[0] == 'M'
@@ -13,7 +13,7 @@ var datas =
 
 It takes records between the ages of 18 and 30 and ranks from small to large.
 ```C#
-MochaDatabase db = new MochaDatabase("path");
+MochaDatabase db = new MochaDatabase("path=.\\mydb.mochadb");
 MochaTable personels = (MochaResult<MochaTable>)db.GetTable("Personels");
 var datas =
     from value in personels.Rows
