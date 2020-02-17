@@ -4,7 +4,7 @@ Connection strings are used for connections. They are processed by MochaProvider
 ```C#
 "Path = .\\Databases\\Personels.mochadb"
 "Path = .\\Databases\\Personels.mochadb; Password=1234"
-"Password= 1234;Path =.\\Databases.Personels.mochadb"
+"Password= 1234;Path =.\\Databases.Personels.mochadb; AutoConnect= True"
 ```
 <br>
 
@@ -16,21 +16,23 @@ If an attribute is not defined or incorrectly defined, its default value is assi
 If more than one attribute is defined, the attributes are ';' should be separated by.
 <table border="1">
     <tr>
-        <td><strong>Path</strong></td>
-        <td width="100%">Specifies the path of the database.</td>
-        <td><strong>Data:</strong></td>
-        <td>string</td>
+        <td width="15%"><strong>Name</strong></td>
+        <td width="73.8%"><strong>Function</strong></td>
+        <td width="20%"><strong>Value Type</strong></td>
     </tr>
     <tr>
-        <td><strong>Password</strong></td>
-        <td width="100%">Specifies the password of the database.</td>
-        <td><strong>Data:</strong></td>
-        <td>string</td>
+        <td>Path</td>
+        <td>Specifies the path of the database.</td>
+        <td>String</td>
     </tr>
     <tr>
-        <td><strong>AutoConnect</strong></td>
-        <td width="100%">If true, it is automatically connected to the database.</td>
-        <td><strong>Data:</strong></td>
+        <td>Password</td>
+        <td>Specifies the password of the database.</td>
+        <td>String</td>
+    </tr>
+    <tr>
+        <td>AutoConnect</td>
+        <td">If true, it is automatically connected to the database.</td>
         <td>True/False</td>
     </tr>
 </table>
