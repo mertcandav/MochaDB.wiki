@@ -1,20 +1,62 @@
 <table border="1">
     <tr>
-        <td><strong>String</strong></td>
-        <td width="100%">String value.</td>
-        <td><strong>Value Type</strong></td>
-        <td>String</td>
+        <td width="15%"><strong>Value Name</strong></td>
+        <td width="68%"><strong>Description</strong></td>
+        <td><strong>Value type in code</strong></td>
     </tr>
     <tr>
-        <td><strong>Unique</strong></td>
-        <td width="100%">Unique string value.</td>
-        <td><strong>Value Type</strong></td>
         <td>String</td>
+        <td>Represents text as a sequence of UTF-16 code units.</td>
+        <td>System.String</td>
     </tr>
     <tr>
-        <td><strong>Char</strong></td>
-        <td width="100%">Character value.</td>
-        <td><strong>Value Type</strong></td>
+        <td>Unique</td>
+        <td>Represents unique text data.</td>
+        <td>System.String</td>
+    </tr>
+    <tr>
         <td>Char</td>
+        <td>Represents a character as a UTF-16 code unit.</td>
+        <td>System.Char</td>
+    </tr>
+    <tr>
+        <td>Int16</td>
+        <td>Represents a 16-bit signed integer.</td>
+        <td>System.Int16</td>
+    </tr>
+    <tr>
+        <td>Int32</td>
+        <td>Represents a 32-bit signed integer.</td>
+        <td>System.Int32</td>
+    </tr>
+    <tr>
+        <td>Int64</td>
+        <td>Represents a 64-bit signed integer.</td>
+        <td>System.Int64</td>
+    </tr>
+    <tr>
+        <td>AutoInt</td>
+        <td>Represents an auto-incrementing integer.</td>
+        <td>System.Int32</td>
+    </tr>
+    <tr>
+        <td>Decimal</td>
+        <td>Represents a decimal floating-point number.</td>
+        <td>System.Decimal</td>
+    </tr>
+    <tr>
+        <td>Double</td>
+        <td>Represents a double-precision floating-point number.</td>
+        <td>System.Double</td>
+    </tr>
+    <tr>
+        <td>Float</td>
+        <td>Represents a single-precision floating-point number.</td>
+        <td>System.Single</td>
+    </tr>
+    <tr>
+        <td>Byte</td>
+        <td>Represents an 8-bit unsigned integer.</td>
+        <td>System.Byte</td>
     </tr>
 </table>
