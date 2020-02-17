@@ -13,6 +13,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
     - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaProviderAttribute">MochaProviderAttribute</a>
 
 ### Data modeling
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/Data-Types">Data Types</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaTable">MochaTable</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaColumn">MochaColumn</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaRow">MochaRow</a>
