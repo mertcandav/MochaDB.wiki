@@ -285,6 +285,14 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td><strong>GETSTACKITEMDESCRIPTION</strong>:StackName:Path</td>
        <td width="100%">Return description of stack item.</td>
     </tr>
+    <tr>
+       <td><strong>GETDATA</strong>:TableName:ColumnName:DataIndex</td>
+       <td width="100%">Return data by index.</td>
+    </tr>
+    <tr>
+       <td><strong>GETCOLUMNDATATYPE</strong>:TableName:ColumnName</td>
+       <td width="100%">Return data type of column.</td>
+    </tr>
 </table>
 
 <br>
