@@ -9,15 +9,26 @@
     </tr>
     <tr>
         <td><strong>Long</strong></td>
-        <td width="100%">64-Bit integer. <strong>||</strong> Between -9223372036854775808 and 9.223.372.036.854.775.807</td>
+        <td width="100%">64-Bit signed integer. <strong>||</strong> Between -9223372036854775808 and 9.223.372.036.854.775.807</td>
     </tr>
     <tr>
         <td><strong>Integer</strong></td>
-        <td width="100%">32-Bit integer. <strong>||</strong> Between -2.147.483.648 and 2.147.483.647</td>
+        <td width="100%">32-Bit signed integer. <strong>||</strong> Between -2.147.483.648 and 2.147.483.647</td>
     </tr>
     <tr>
         <td><strong>Short</strong></td>
-        <td width="100%">16-Bit integer. <strong>||</strong> Between 32.768 and 32.767</td>
+        <td width="100%">16-Bit signed integer. <strong>||</strong> Between 32.768 and 32.767</td>
+    </tr>
+    <tr>
+        <td><strong>ULong</strong></td>
+        <td width="100%">64-Bit unsigned integer. <strong>||</strong> Between 0 and 18.446.744.073.709.551.615</tr>
+    <tr>
+        <td><strong>UInteger</strong></td>
+        <td width="100%">32-Bit unsigned integer. <strong>||</strong> Between 0 and 4.294.967.295</td>
+    </tr>
+    <tr>
+        <td><strong>UShort</strong></td>
+        <td width="100%">16-Bit unsigned integer. <strong>||</strong> Between 0 and 65.535</td>
     </tr>
     <tr>
         <td><strong>Decimal</strong></td>
@@ -34,6 +45,14 @@
     <tr>
         <td><strong>Boolean</strong></td>
         <td width="100%">True or False.</td>
+    </tr>
+    <tr>
+        <td><strong>Byte</strong></td>
+        <td width="100%">8-Bit unsigned integer. <strong>||</strong> Between 0 and 255</td>
+    </tr>
+    <tr>
+        <td><strong>SByte</strong></td>
+        <td width="100%">8-Bit signed integer. <strong>||</strong> Between -128 and 127</td>
     </tr>
 </table>
 
