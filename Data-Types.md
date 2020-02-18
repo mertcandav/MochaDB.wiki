@@ -35,6 +35,21 @@
         <td>System.Int64</td>
     </tr>
     <tr>
+        <td>UInt16</td>
+        <td>Represents a 16-bit unsigned integer.</td>
+        <td>System.UInt16</td>
+    </tr>
+    <tr>
+        <td>UInt32</td>
+        <td>Represents a 32-bit unsigned integer.</td>
+        <td>System.UInt32</td>
+    </tr>
+    <tr>
+        <td>UInt64</td>
+        <td>Represents a 64-bit unsigned integer..</td>
+        <td>System.UInt64</td>
+    </tr>
+    <tr>
         <td>AutoInt</td>
         <td>Represents an auto-incrementing integer.</td>
         <td>System.Int32</td>
@@ -58,5 +73,15 @@
         <td>Byte</td>
         <td>Represents an 8-bit unsigned integer.</td>
         <td>System.Byte</td>
+    </tr>
+    <tr>
+        <td>SByte</td>
+        <td>Represents an 8-bit signed integer.</td>
+        <td>System.SByte</td>
+    </tr>
+    <tr>
+        <td>Boolean</td>
+        <td>Represents a Boolean (true or false) value.</td>
+        <td>System.Boolean</td>
     </tr>
 </table>
