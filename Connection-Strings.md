@@ -17,7 +17,7 @@ If more than one attribute is defined, the attributes are ';' should be separate
 <table border="1">
     <tr>
         <td width="15%"><strong>Name</strong></td>
-        <td width="73.8%"><strong>Function</strong></td>
+        <td width="74.2%"><strong>Function</strong></td>
         <td width="20%"><strong>Value Type</strong></td>
     </tr>
     <tr>
@@ -33,6 +33,16 @@ If more than one attribute is defined, the attributes are ';' should be separate
     <tr>
         <td>AutoConnect</td>
         <td">If true, it is automatically connected to the database.</td>
+        <td>True/False</td>
+    </tr>
+    <tr>
+        <td>Readonly</td>
+        <td">If true, cannot task of write in database.</td>
+        <td>True/False</td>
+    </tr>
+    <tr>
+        <td>AutoCreate</td>
+        <td">If True, a new database will be created if there is no database every time a connection is opened.</td>
         <td>True/False</td>
     </tr>
 </table>
