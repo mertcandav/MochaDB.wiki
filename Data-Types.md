@@ -1,7 +1,7 @@
 <table border="1">
     <tr>
         <td width="15%"><strong>Value Name</strong></td>
-        <td width="68%"><strong>Description</strong></td>
+        <td width="68.6%"><strong>Description</strong></td>
         <td><strong>Value type in code</strong></td>
     </tr>
     <tr>
@@ -83,5 +83,10 @@
         <td>Boolean</td>
         <td>Represents a Boolean (true or false) value.</td>
         <td>System.Boolean</td>
+    </tr>
+    <tr>
+        <td>DateTime</td>
+        <td>Represents an instant in time, typically expressed as a date and time of day.</td>
+        <td>System.DateTime</td>
     </tr>
 </table>
