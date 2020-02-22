@@ -54,6 +54,10 @@
         <td><strong>SByte</strong></td>
         <td width="100%">8-Bit signed integer. <strong>||</strong> Between -128 and 127</td>
     </tr>
+    <tr>
+        <td><strong>DateTime</strong></td>
+        <td width="100%">Date and time.</td>
+    </tr>
 </table>
 
 <br>
