@@ -135,6 +135,10 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Rename stack.</td>
     </tr>
     <tr>
+       <td><strong>RENAMESTACKITEM</strong>:StackName:NewName:Path</td>
+       <td width="100%">Rename stack item.</td>
+    </tr>
+    <tr>
        <td><strong>CREATESTACKITEM</strong>:StackName:ItemName:Path</td>
        <td width="100%">Add new empty stack item.</td>
     </tr>
