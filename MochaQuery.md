@@ -10,7 +10,7 @@ MochaQuery query = new MochaQuery(new MochaDatabase("path=.\\mydb.mochadb"));
 
 <strong>WARNING</strong><br>
 It can be dangerous when it is not necessary to create it normally.<br>
-It requires you to have the Mocha Database object, but remember, the "Query" property of the MochaDatabase object already returns a MochaQuery object that is mapped to it.
+It requires you to have the MochaDatabase object, but remember, the "Query" property of the MochaDatabase object already returns a MochaQuery object that is mapped to it.
 
 <br>
 
