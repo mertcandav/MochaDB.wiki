@@ -170,6 +170,26 @@ Commands that can be run only. they are not commands that return values.
        <td><strong>CLEARTABLES</strong></td>
        <td width="100%">Remove all tables.</td>
     </tr>
+    <tr>
+       <td><strong>FILESYSTEM_CLEARDISKS</strong></td>
+       <td width="100%">Remove all disks from file system.</td>
+    </tr>
+    <tr>
+       <td><strong>FILESYSTEM_REMOVEDISK</strong>:Root</td>
+       <td width="100%">Remove disk from file system.</td>
+    </tr>
+    <tr>
+       <td><strong>FILESYSTEM_REMOVEDIRECTORY</strong>:Path</td>
+       <td width="100%">Remove directory from file system.</td>
+    </tr>
+    <tr>
+       <td><strong>FILESYSTEM_REMOVEFILE</strong>:Path</td>
+       <td width="100%">Remove file from file system.</td>
+    </tr>
+    <tr>
+       <td><strong>FILESYSTEM_UPLOADFILE</strong>:Path:VirtualPath</td>
+       <td width="100%">Upload file in file system.</td>
+    </tr>
 </table>
 
 <br>
@@ -300,6 +320,18 @@ They are commands that return a value. They are returned as "object", Dynamic co
     <tr>
        <td><strong>GETCOLUMNDATATYPE</strong>:TableName:ColumnName</td>
        <td width="100%">Return data type of column.</td>
+    </tr>
+    <tr>
+       <td><strong>FILESYSTEM_EXISTSDIRECTORY</strong>:Path</td>
+       <td width="100%">Return true if directory exists in file system but return false if directory not exists.</td>
+    </tr>
+    <tr>
+       <td><strong>FILESYSTEM_EXISTSFILE</strong>:Path</td>
+       <td width="100%">Return true if file exists in file system but return false if file not exists.</td>
+    </tr>
+    <tr>
+       <td><strong>FILESYSTEM_EXISTSDISK</strong>:Root</td>
+       <td width="100%">Return true if disk exists in file system but return false if disk not exists.</td>
     </tr>
 </table>
 
