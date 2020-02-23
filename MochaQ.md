@@ -155,6 +155,10 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Set description of stack item.</td>
     </tr>
     <tr>
+       <td><strong>CLEARALL</strong></td>
+       <td width="100%">Remove all sectors, stacks, tables and others.</td>
+    </tr>
+    <tr>
        <td><strong>CLEARSECTORS</strong></td>
        <td width="100%">Remove all sectors.</td>
     </tr>
