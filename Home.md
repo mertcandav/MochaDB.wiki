@@ -22,7 +22,13 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaStack">MochaStack</a><br>
     - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaStackItem">MochaStackItem</a>
 
-### Querys
+### FileSystem
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaFileSystem">MochaFileSystem</a>
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaDisk">MochaDisk</a>
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaDirectory">MochaDirectory</a>
+- <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaFile">MochaFile</a>
+
+### Querying
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaQuery">MochaQuery<a/>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/MochaQ">MochaQ</a>
 - <a href="https://github.com/MertcanDavulcu/MochaDB/wiki/LINQ">LINQ</a>
