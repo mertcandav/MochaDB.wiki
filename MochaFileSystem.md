@@ -1,6 +1,11 @@
 Allows you to access and manage the file system in the FileSystem database.<br>
 It is an object to use in code.
 
+<br>
+
+MochaDB's file system like a operating system's file systems.<br>
+If you are familiar, you are unlikely to have difficulty understanding.
+
 ### Examples
 Creates a new MochaFileSystem and creates a MochaDatabase and adds a reference.
 ```C#
