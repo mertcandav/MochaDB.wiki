@@ -194,6 +194,10 @@ Commands that can be run only. they are not commands that return values.
        <td><strong>FILESYSTEM_CREATEDISK</strong>:Root:Name</td>
        <td width="100%">Create new empty disk in file system.</td>
     </tr>
+    <tr>
+       <td><strong>FILESYSTEM_CREATEDIRECTORY</strong>:Path:Name</td>
+       <td width="100%">Create new empty directory in file system.</td>
+    </tr>
 </table>
 
 <br>
