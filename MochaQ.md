@@ -187,10 +187,6 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Remove file from file system.</td>
     </tr>
     <tr>
-       <td><strong>FILESYSTEM_UPLOADFILE</strong>:Path:VirtualPath</td>
-       <td width="100%">Upload file in file system.</td>
-    </tr>
-    <tr>
        <td><strong>FILESYSTEM_CREATEDISK</strong>:Root:Name</td>
        <td width="100%">Create new empty disk in file system.</td>
     </tr>
