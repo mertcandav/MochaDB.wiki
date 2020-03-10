@@ -4,7 +4,7 @@ Connection strings are used for connections. They are processed by MochaProvider
 ```C#
 "Path = .\\Databases\\Personels.mochadb"
 "Path = .\\Databases\\Personels.mochadb; Password=1234"
-"Password= 1234;Path =.\\Databases.Personels.mochadb; AutoConnect= True"
+"Password= 1234;Path =.\\Databases\\Personels.mochadb; AutoConnect= True"
 ```
 <br>
 
