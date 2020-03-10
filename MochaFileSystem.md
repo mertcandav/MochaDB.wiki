@@ -23,12 +23,12 @@ It requires you to have the MochaDatabase object, but remember, the "FileSystem"
 ### FileSystem use examples
 Upload png file and get from filesystem for set to picturebox's image.
 ```C#
-database.FileSystem.UploadFile(".\Pictures\Avatar.png","C/AppDocuments/Pictures/Avatar.png");
-pictureBox1.Image = Image.FromStream(database.FileSystem.GetFile("C/AppDocuments/Pictures/Avatar.png").Value.ToStream())
+database.FileSystem.UploadFile(".\\Pictures\\Avatar.png","C/AppDocuments/Pictures/Avatar.png");
+pictureBox1.Image = Image.FromStream(database.FileSystem.GetFile("C/AppDocuments/Pictures/Avatar.png").Value.Stream)
 ```
 
 Upload txt file and get from filesystem for set to string variable.
 ```C#
-database.FileSystem.UploadFile(".\Logs.txt","C/AppDocuments/Logs/Logs.txt");
+database.FileSystem.UploadFile(".\\Logs.txt","C/AppDocuments/Logs/Logs.txt");
 string logs = database.FileSystem.GetFile("C/AppDocuments/Logs/Logs.txt").Value.ToText();
 ```
