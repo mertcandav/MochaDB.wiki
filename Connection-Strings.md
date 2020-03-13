@@ -45,4 +45,9 @@ If more than one attribute is defined, the attributes are ';' should be separate
         <td">If True, a new database will be created if there is no database every time a connection is opened.</td>
         <td>True/False</td>
     </tr>
+    <tr>
+        <td>Logs</td>
+        <td">If true, a copy of the database is kept in database whenever the content changes.</td>
+        <td>True/False</td>
+    </tr>
 </table>
