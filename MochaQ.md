@@ -23,6 +23,22 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Reset the all tables.</td>
     </tr>
     <tr>
+       <td><strong>CLEARLOGS</strong></td>
+       <td width="100%">Clear all logs.</td>
+    </tr>
+    <tr>
+       <td><strong>RESTORETOFIRSTLOG</strong></td>
+       <td width="100%">Restore database to first keeped log.</td>
+    </tr>
+    <tr>
+       <td><strong>RESTORETOLASTLOG</strong></td>
+       <td width="100%">Restore database to last keeped log.</td>
+    </tr>
+    <tr>
+       <td><strong>RESTORETOLOG</strong>:id</td>
+       <td width="100%">Restore database to log by id.</td>
+    </tr>
+    <tr>
        <td><strong>RESETTABLE</strong>:TableName</td>
        <td width="100%">Reset the table.</td>
     </tr>
@@ -214,6 +230,10 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td width="100%">Returns all tables in database.</td>
     </tr>
     <tr>
+       <td><strong>GETLOGS</strong></td>
+       <td width="100%">Returns all logs.</td>
+    </tr>
+    <tr>
        <td><strong>GETDATAS</strong></td>
        <td width="100%">Returns all datas in database.</td>
     </tr>
@@ -304,6 +324,10 @@ They are commands that return a value. They are returned as "object", Dynamic co
     <tr>
        <td><strong>EXISTSSTACKITEM</strong>:StackName:Path</td>
        <td width="100%">Returns whether there is a stack item with the specified path.</td>
+    </tr>
+    <tr>
+       <td><strong>EXISTSLOG</strong>:id</td>
+       <td width="100%">Returns whether there is a log with the specified id.</td>
     </tr>
     <tr>
        <td><strong>GETSTACKITEMVALUE</strong>:StackName:Path</td>
