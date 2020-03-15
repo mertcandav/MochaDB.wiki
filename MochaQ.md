@@ -203,103 +203,103 @@ They are commands that return a value. They are returned as "object", Dynamic co
 <table border="1">
     <tr>
        <td><strong>GETPASSWORD</strong></td>
-       <td width="100%">Return password of database.</td>
+       <td width="100%">Returns password of database.</td>
     </tr>
     <tr>
        <td><strong>GETDESCRIPTION</strong></td>
-       <td width="100%">Return description of database.</td>
+       <td width="100%">Returns description of database.</td>
     </tr>
     <tr>
        <td><strong>GETTABLES</strong></td>
-       <td width="100%">Return all tables in database.</td>
+       <td width="100%">Returns all tables in database.</td>
     </tr>
     <tr>
        <td><strong>GETDATAS</strong></td>
-       <td width="100%">Return all datas in database.</td>
+       <td width="100%">Returns all datas in database.</td>
     </tr>
     <tr>
        <td><strong>TABLECOUNT</strong></td>
-       <td width="100%">Return table count in database.</td>
+       <td width="100%">Returns table count in database.</td>
     </tr>
     <tr>
        <td><strong>GETFIRSTCOLUMN_NAME</strong>:TableName</td>
-       <td width="100%">Return first table name in database.</td>
+       <td width="100%">Returns first table name in database.</td>
     </tr>
     <tr>
        <td><strong>GETTABLE</strong>:TableName</td>
-       <td width="100%">Return table by name.</td>
+       <td width="100%">Returns table by name.</td>
     </tr>
     <tr>
        <td><strong>GETCOLUMNS</strong>:TableName</td>
-       <td width="100%">Return all column in table.</td>
+       <td width="100%">Returns all column in table.</td>
     </tr>
     <tr>
        <td><strong>GETDATAS</strong>:TableName</td>
-       <td width="100%">Return all datas in table.</td>
+       <td width="100%">Returns all datas in table.</td>
     </tr>
     <tr>
        <td><strong>GETROWS</strong>:TableName</td>
-       <td width="100%">Return all rows in table.</td>
+       <td width="100%">Returns all rows in table.</td>
     </tr>
     <tr>
        <td><strong>COLUMNCOUNT</strong>:TableName</td>
-       <td width="100%">Return column count in table.</td>
+       <td width="100%">Returns column count in table.</td>
     </tr>
     <tr>
        <td><strong>DATACOUNT</strong>:TableName</td>
-       <td width="100%">Return data count in table.</td>
+       <td width="100%">Returns data count in table.</td>
     </tr>
     <tr>
        <td><strong>ROWCOUNT</strong>:TableName</td>
-       <td width="100%">Return row count in table.</td>
+       <td width="100%">Returns row count in table.</td>
     </tr>
     <tr>
        <td><strong>EXISTSTABLE</strong>:TableName</td>
-       <td width="100%">Return true if table exists but return false if table not exists.</td>
+       <td width="100%">Returns true if table exists but return false if table not exists.</td>
     </tr>
     <tr>
        <td><strong>EXISTSSECTOR</strong>:SectorName</td>
-       <td width="100%">Return true if sector exists but return false if sector not exists.</td>
+       <td width="100%">Returns true if sector exists but return false if sector not exists.</td>
     </tr>
     <tr>
        <td><strong>GETSECTORDATA</strong>:SectorName</td>
-       <td width="100%">Return data of sector.</td>
+       <td width="100%">Returns data of sector.</td>
     </tr>
     <tr>
        <td><strong>GETSECTORDESCRIPTION</strong>:SectorName</td>
-       <td width="100%">Return description of sector.</td>
+       <td width="100%">Returns description of sector.</td>
     </tr>
     <tr>
        <td><strong>DATACOUNT</strong>:TableName:ColumnName</td>
-       <td width="100%">Return data count of column.</td>
+       <td width="100%">Returns data count of column.</td>
     </tr>
     <tr>
        <td><strong>GETCOLUMN</strong>:TableName:ColumnName</td>
-       <td width="100%">Return row.</td>
+       <td width="100%">Returns row.</td>
     </tr>
     <tr>
        <td><strong>EXISTSCOLUMN</strong>:TableName:ColumnName</td>
-       <td width="100%">Return true if column exists in table but return false if column not exists in table.</td>
+       <td width="100%">Returns true if column exists in table but return false if column not exists in table.</td>
     </tr>
     <tr>
        <td><strong>EXISTSDATA</strong>:TableName:ColumnName:Data</td>
-       <td width="100%">Return true if data exists in table but return false if data not exists in table.</td>
+       <td width="100%">Returns true if data exists in table but return false if data not exists in table.</td>
     </tr>
     <tr>
        <td><strong>GETDATAS</strong>:TableName:ColumnName</td>
-       <td width="100%">Return datas in column.</td>
+       <td width="100%">Returns datas in column.</td>
     </tr>
     <tr>
        <td><strong>GETCOLUMNDESCRIPTION</strong>:TableName:ColumnName</td>
-       <td width="100%">Return column description.</td>
+       <td width="100%">Returns column description.</td>
     </tr>
     <tr>
        <td><strong>GETSECTOR</strong>:Name</td>
-       <td width="100%">Get sector by name.</td>
+       <td width="100%">Returns sector by name.</td>
     </tr>
     <tr>
        <td><strong>EXISTSTACK</strong>:Name</td>
-       <td width="100%">Return true if stack exists but return false if stack not exists.</td>
+       <td width="100%">Returns true if stack exists but return false if stack not exists.</td>
     </tr>
     <tr>
        <td><strong>EXISTSSTACKITEM</strong>:StackName:Path</td>
@@ -307,35 +307,70 @@ They are commands that return a value. They are returned as "object", Dynamic co
     </tr>
     <tr>
        <td><strong>GETSTACKITEMVALUE</strong>:StackName:Path</td>
-       <td width="100%">Return value of stack item.</td>
+       <td width="100%">Returns value of stack item.</td>
     </tr>
     <tr>
        <td><strong>GETSTACKDESCRIPTION</strong>:StackName:Description</td>
-       <td width="100%">Return description of stack by name.</td>
+       <td width="100%">Returns description of stack by name.</td>
     </tr>
     <tr>
        <td><strong>GETSTACKITEMDESCRIPTION</strong>:StackName:Path</td>
-       <td width="100%">Return description of stack item.</td>
+       <td width="100%">Returns description of stack item.</td>
     </tr>
     <tr>
        <td><strong>GETDATA</strong>:TableName:ColumnName:DataIndex</td>
-       <td width="100%">Return data by index.</td>
+       <td width="100%">Returns data by index.</td>
     </tr>
     <tr>
        <td><strong>GETCOLUMNDATATYPE</strong>:TableName:ColumnName</td>
-       <td width="100%">Return data type of column.</td>
+       <td width="100%">Returns data type of column.</td>
     </tr>
     <tr>
        <td><strong>FILESYSTEM_EXISTSDIRECTORY</strong>:Path</td>
-       <td width="100%">Return true if directory exists in file system but return false if directory not exists.</td>
+       <td width="100%">Returns true if directory exists in file system but return false if directory not exists.</td>
     </tr>
     <tr>
        <td><strong>FILESYSTEM_EXISTSFILE</strong>:Path</td>
-       <td width="100%">Return true if file exists in file system but return false if file not exists.</td>
+       <td width="100%">Returns true if file exists in file system but return false if file not exists.</td>
     </tr>
     <tr>
        <td><strong>FILESYSTEM_EXISTSDISK</strong>:Root</td>
-       <td width="100%">Return true if disk exists in file system but return false if disk not exists.</td>
+       <td width="100%">Returns true if disk exists in file system but return false if disk not exists.</td>
+    </tr>
+       <td><strong>#REMOVETABLE</strong>:TableName</td>
+       <td width="100%">Remove the table and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#REMOVESECTOR</strong>:SectorName</td>
+       <td width="100%">Remove the sector and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#REMOVECOLUMN</strong>:TableName:ColumnName</td>
+       <td width="100%">Remove the column and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#REMOVEROW</strong>:TableName:RowIndex</td>
+       <td width="100%">Remove the row and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#REMOVESTACKITEM</strong>:StackName:Path</td>
+       <td width="100%">Remove stack item and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#REMOVESTACK</strong>:Name</td>
+       <td width="100%">Remove stack by name and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#FILESYSTEM_REMOVEDISK</strong>:Root</td>
+       <td width="100%">Remove disk from file system and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#FILESYSTEM_REMOVEDIRECTORY</strong>:Path</td>
+       <td width="100%">Remove directory from file system and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#FILESYSTEM_REMOVEFILE</strong>:Path</td>
+       <td width="100%">Remove file from file system and returns result.</td>
     </tr>
 </table>
 
