@@ -45,5 +45,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/mertcandav/MochaDB/wiki/How-to-work-log-system%3F">How to work log system?</a>
 - <a href="https://github.com/mertcandav/MochaDB/wiki/How-to-restore-from-logs%3F">How to restore from logs?</a>
 
-### Other
+### Important
 - <a href="https://github.com/mertcandav/MochaDB/wiki/Warnings">Warnings</a>
+- <a href="https://github.com/mertcandav/MochaDB/wiki/Reporting">Reporting</a>
+- <a href="https://github.com/mertcandav/MochaDB/wiki/Donate">Donate</a>
