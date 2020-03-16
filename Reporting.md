@@ -6,6 +6,6 @@ To report: <a href="https://github.com/mertcandav/MochaDB/issues/new">Report Bug
 <br>
 
 Oh, didn't you encounter a problem? I'm glad about that! Just a suggestion or feature you need?<br>
-To Report: <a href="https://github.com/mertcandav/MochaDB/issues/new">Report suggestions or feature need</a>
+To report: <a href="https://github.com/mertcandav/MochaDB/issues/new">Report suggestions or feature need</a>
 
 </strong>
