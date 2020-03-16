@@ -41,5 +41,9 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/mertcandav/MochaDB/wiki/Functions">Functions</a>
 - <a href="https://github.com/mertcandav/MochaDB/wiki/Compiler-Events">Compiler events</a>
 
+### Logging
+- <a href="https://github.com/mertcandav/MochaDB/wiki/How-to-work-log-system%3F">How to work log system?</a>
+- <a href="https://github.com/mertcandav/MochaDB/wiki/How-to-restore-from-logs%3F">How to restore from logs?</a>
+
 ### Other
 - <a href="https://github.com/mertcandav/MochaDB/wiki/Warnings">Warnings</a>
