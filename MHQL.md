@@ -29,3 +29,26 @@ Allows you to get the areas to be used. To get the table itself completely, it i
 ```USE Persons.Name RETURN```: Returns only 'Name' column content from 'Persons' tables. <br>
 ```USE Persons.ID, Persons.Name RETURN```: Returns 'ID' and 'Name' columns content from 'Persons' tables. <br>
 ```USE Persons, Persons RETURN```: Returns the 'Persons' table by integrating it twice in the same table.
+
+<br>
+
+- ```ASC``` <br>
+It can only be used next to the ORDERBY keyword. It means increasing order from small to large.<br>
+<b>Examples</b><br>
+```USE Persons ORDERBY ASC 1 RETURN```
+
+<br>
+
+- ```DESC``` <br>
+Can only be used next to the keyword ORDERBY. It means the descending order from large to small.<br>
+<b>Examples</b><br>
+```USE Persons ORDERBY DESC 1 RETURN```
+
+<br>
+
+- ```ORDERBY``` <br>
+Reports that there will be data sorting, like orderby command of SQL.<br>
+Item index must be declared. (Index logic, 0 represents the first item.)<br>
+<b>Examples</b><br>
+```USE Persons ORDERBY DESC 0 RETURN```: Order with Descending(DESC) <br>
+```USE Persons.Name, Persons.Age ORDERBY 1 RETURN```: Default Ascending(ASC)
