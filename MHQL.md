@@ -1,0 +1,31 @@
+MHQL(<b>M</b>oc<b>h</b>adb <b>Q</b>uery <b>L</b>anguage), It is a data query language like SQL.<br>
+However, as you know, although MochaDB is included in the RDBMS (Relational Database Management System) category, it has a slightly different design than the others. Therefore, MochaDB hosts MHQL, a data language for its ecosystem. Although it is somewhat different in syntax with SQL, it's easy enough for those who have worked with SQL to easily grasp it. Newcomers can learn without difficulty.<br>
+
+MHQL is generally much faster than SQL. Although it is a language in itself, it is operated with the help of Interpreter. This Interpreter is written in C#. So the logic of work is similar to MochaScript. When you work with MHQL in C #, the functions and classes you use when working with classic, OleDb and MSSQL objects are quite similar, so you will not suffer much foreignness.<br>
+
+Objects are located in the ```MochaDB.Mhql``` namespace. They are run in the code with the ``MochaDbCommand`` object.
+
+#### Code Examples
+```C#
+var command = new MochaDbCommand("USE Persons RETURN",db);
+MochaTableResult table = command.ExecuteScalar() as MochaTableResult;
+```
+
+#### Keywords
+- ```RETURN``` <br>
+Indicates that the code is returning data. If it is not written, you will not be able to pull data.<br>
+It is written alone at the end of the command.<br>
+<b>Examples</b><br>
+```USE Persons RETURN``` <br>
+```USE Persons.Name RETURN``` <br>
+```USE Persons.ID, Persons.Name RETURN```
+
+<br>
+
+- ```USE``` <br>
+Allows you to get the areas to be used. To get the table itself completely, it is necessary to specify the name of the table by separating it with a period to get the column. Name conflicts are ignored. For this reason, you can print the same table twice and print it out as a single table, and combine the columns of the different tables in a single table. If the rows do not match, empty string data is assigned to the data of that column regardless of the data type.<br>
+<b>Examples</b><br>
+```USE Persons RETURN```: Returns all 'Persons' table content. <br>
+```USE Persons.Name RETURN```: Returns only 'Name' column content from 'Persons' tables. <br>
+```USE Persons.ID, Persons.Name RETURN```: Returns 'ID' and 'Name' columns content from 'Persons' tables. <br>
+```USE Persons, Persons RETURN```: Returns the 'Persons' table by integrating it twice in the same table.
