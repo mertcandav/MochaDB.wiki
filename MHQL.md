@@ -69,3 +69,12 @@ It can only be used alongside "MUST". Indicates that there is another condition.
 <b>Examples</b><br>
 ```USE Persons MUST 0(Mike) AND 3(Male|Female) RETURN``` <br>
 ```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(18|19|20) ORDERBY 1 RETURN```
+
+<br>
+
+- ```GROUPBY``` <br>
+Like ``GROUPBY`` command of SQL. The style of writing is different.<br>
+It groups the data according to the specified index in the "Datas" column and returns the number of that data in the "Count" column.<br>
+<b>Examples</b><br>
+```USE Persons MUST 0(m.*|z.*) AND 3(Male|Female) GROUPBY 0 RETURN``` <br>
+```USE Persons.Name, Persons.Age GROUPBY 1 RETURN```
