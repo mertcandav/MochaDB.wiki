@@ -1,7 +1,7 @@
 MHQL(<b>M</b>oc<b>h</b>adb <b>Q</b>uery <b>L</b>anguage), It is a data query language like SQL.<br>
 However, as you know, although MochaDB is included in the RDBMS (Relational Database Management System) category, it has a slightly different design than the others. Therefore, MochaDB hosts MHQL, a data language for its ecosystem. Although it is somewhat different in syntax with SQL, it's easy enough for those who have worked with SQL to easily grasp it. Newcomers can learn without difficulty.<br>
 
-MHQL is generally much faster than SQL. Although it is a language in itself, it is operated with the help of Interpreter. This Interpreter is written in C#. So the logic of work is similar to MochaScript. When you work with MHQL in C #, the functions and classes you use when working with classic, OleDb and MSSQL objects are quite similar, so you will not suffer much foreignness.<br>
+MHQL is generally much faster than SQL. Although it is a language in itself, it is operated with the help of Interpreter. This Interpreter is written in C#. So the logic of work is similar to MochaScript. When you work with MHQL in C#, the functions and classes you use when working with classic, OleDb and MSSQL objects are quite similar, so you will not suffer much foreignness.<br>
 
 Objects are located in the ```MochaDB.Mhql``` namespace. They are run in the code with the ``MochaDbCommand`` object.
 
@@ -47,8 +47,17 @@ Can only be used next to the keyword ORDERBY. It means the descending order from
 <br>
 
 - ```ORDERBY``` <br>
-Reports that there will be data sorting, like orderby command of SQL.<br>
+Reports that there will be data sorting, like ``ORDERBY`` command of SQL.<br>
 Item index must be declared. (Index logic, 0 represents the first item.)<br>
 <b>Examples</b><br>
 ```USE Persons ORDERBY DESC 0 RETURN```: Order with Descending(DESC) <br>
 ```USE Persons.Name, Persons.Age ORDERBY 1 RETURN```: Default Ascending(ASC)
+
+<br>
+
+- ```MUST``` <br>
+Like ``WHERE`` command of SQL. The style of writing is different.
+<br>The column is specified and a regex query is written in parentheses.><br>
+<b>Examples</b><br>
+```USE Persons MUST 0(Mike) RETURN``` <br>
+```USE Persons.Name, Persons.Age MUST 1(18|19|20) ORDERBY 1 RETURN```
