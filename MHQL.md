@@ -57,7 +57,15 @@ Item index must be declared. (Index logic, 0 represents the first item.)<br>
 
 - ```MUST``` <br>
 Like ``WHERE`` command of SQL. The style of writing is different.
-<br>The column is specified and a regex query is written in parentheses.><br>
+<br>The column is specified and a regex query is written in parentheses.<br>
 <b>Examples</b><br>
 ```USE Persons MUST 0(Mike) RETURN``` <br>
 ```USE Persons.Name, Persons.Age MUST 1(18|19|20) ORDERBY 1 RETURN```
+
+<br>
+
+- ```AND``` <br>
+It can only be used alongside "MUST". Indicates that there is another condition.<br>
+<b>Examples</b><br>
+```USE Persons MUST 0(Mike) AND 3(Male|Female) RETURN``` <br>
+```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(18|19|20) ORDERBY 1 RETURN```
