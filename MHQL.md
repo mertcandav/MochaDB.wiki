@@ -10,6 +10,15 @@ Objects are located in the ```MochaDB.Mhql``` namespace. They are run in the cod
 var command = new MochaDbCommand("USE Persons RETURN",db);
 MochaTableResult table = command.ExecuteScalar() as MochaTableResult;
 ```
+---
+
+#### Comments
+To indicate a comment, comments must be written between the characters ``/*`` and ``*/``. Comments are assumed not to exist in the command.<br>
+#### Examples
+```c
+USE * /* Select all columns from table. */ FROM Persons
+RETURN
+```
 
 #### Keywords
 - ```RETURN``` <br>
