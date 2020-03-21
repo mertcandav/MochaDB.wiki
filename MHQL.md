@@ -78,3 +78,11 @@ It groups the data according to the specified index in the "Datas" column and re
 <b>Examples</b><br>
 ```USE Persons MUST 0(m.*|z.*) AND 3(Male|Female) GROUPBY 0 RETURN``` <br>
 ```USE Persons.Name, Persons.Age GROUPBY 1 RETURN```
+
+<br>
+
+- ```FROM``` <br>
+Equal to ``FROM`` command of SQL. Tables cannot be combined when used!<br>
+<b>Examples</b><br>
+```USE * FROM Persons RETURN``` <br>
+```USE Name,Age FROM Persons RETURN```
