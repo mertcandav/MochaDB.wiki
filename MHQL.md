@@ -102,3 +102,11 @@ Equal to ``FROM`` command of SQL. Tables cannot be combined when used!<br>
 Equal to ``AS`` command of SQL.<br>
 <b>Examples</b><br>
 ```USE Name AS Name of persons, Age AS Age of persons FROM Persons RETURN```
+
+<br>
+
+- ```BETWEEN``` <br>
+Equal to ``BETWEEN`` command of SQL. The style of writing is different.<br>
+Returns a specified numerical range condition. The data of the column in which it is used must contain a numerical value.<br>It is written as ``BETWEEN(columnindex,range1,range2)``.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST BETWEEN(1,18,35) RETURN```
