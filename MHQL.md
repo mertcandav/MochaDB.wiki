@@ -95,3 +95,10 @@ Equal to ``FROM`` command of SQL. Tables cannot be combined when used!<br>
 <b>Examples</b><br>
 ```USE * FROM Persons RETURN``` <br>
 ```USE Name,Age FROM Persons RETURN```
+
+<br>
+
+- ```AS``` <br>
+Equal to ``AS`` command of SQL.<br>
+<b>Examples</b><br>
+```USE Name AS Name of persons, Age AS Age of persons FROM Persons RETURN```
