@@ -20,7 +20,7 @@ USE * /* Select all columns from table. */ FROM Persons
 RETURN
 ```
 
-#### Keywords
+### Keywords
 - ```RETURN``` <br>
 Indicates that the code is returning data. If it is not written, you will not be able to pull data.<br>
 It is written alone at the end of the command.<br>
@@ -103,10 +103,28 @@ Equal to ``AS`` command of SQL.<br>
 <b>Examples</b><br>
 ```USE Name AS Name of persons, Age AS Age of persons FROM Persons RETURN```
 
-<br>
+---
+
+### Functions
 
 - ```BETWEEN``` <br>
 Equal to ``BETWEEN`` command of SQL. The style of writing is different.<br>
 Returns a specified numerical range condition. The data of the column in which it is used must contain a numerical value.<br>It is written as ``BETWEEN(columnindex,range1,range2)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST BETWEEN(1,18,35) RETURN```
+
+<br>
+
+- ```BIGGER``` <br>
+Returns a specified numerical bigger and equal condition. The data of the column in which it is used must contain a numerical value.<br>
+It is written as ``BIGGER(columnindex,value)``.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST BIGGER(1,18) RETURN```
+
+<br>
+
+- ```LOWER``` <br>
+Returns a specified numerical lower and equal condition. The data of the column in which it is used must contain a numerical value.<br>
+It is written as ``LOWER(columnindex,value)``.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST LOWER(1,17) RETURN```
