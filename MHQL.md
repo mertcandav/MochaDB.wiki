@@ -136,3 +136,19 @@ Returns a specified numerical equal to condition. The data of the column in whic
 It is written as ``EQUAL(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST EQUAL(1,18) RETURN```
+
+<br>
+
+- ```STARTW``` <br>
+"Does it start with ...?" Returns the condition.<br>
+It is written as ``STARTW(columnindex,value)``.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST STARTW(0,M) RETURN```
+
+<br>
+
+- ```ENDW``` <br>
+"Does it end with ...?" Returns the condition.<br>
+It is written as ``ENDW(columnindex,value)``.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST ENDW(0,lia) RETURN```
