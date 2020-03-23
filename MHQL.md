@@ -128,3 +128,11 @@ Returns a specified numerical lower and equal condition. The data of the column 
 It is written as ``LOWER(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST LOWER(1,17) RETURN```
+
+<br>
+
+- ```EQUAL``` <br>
+Returns a specified numerical equal to condition. The data of the column in which it is used must contain a numerical value.<br>
+It is written as ``EQUAL(columnindex,value)``.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST EQUAL(1,18) RETURN```
