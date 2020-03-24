@@ -8,20 +8,21 @@ Objects are located in the ```MochaDB.Mhql``` namespace. They are run in the cod
 #### Code Examples
 ```C#
 var command = new MochaDbCommand("USE Persons RETURN",db);
-MochaTableResult table = command.ExecuteScalar() as MochaTableResult;
+var table = command.ExecuteScalar() as MochaTableResult;
 ```
 ---
 
 #### Comments
 To indicate a comment, comments must be written between the characters ``/*`` and ``*/``. Comments are assumed not to exist in the command.<br>
 #### Examples
-```c
-USE * /* Select all columns from table. */ FROM Persons
+```java
+USE * /* Select all columns from table. */
+FROM Persons /*From Persons table.*/
 RETURN
 ```
 
 ### Keywords
-- ```RETURN``` <br>
+- ``RETURN`` <br>
 Indicates that the code is returning data. If it is not written, you will not be able to pull data.<br>
 It is written alone at the end of the command.<br>
 <b>Examples</b><br>
@@ -152,3 +153,41 @@ It is written as ``STARTW(columnindex,value)``.<br>
 It is written as ``ENDW(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST ENDW(0,lia) RETURN```
+
+---
+
+### Example codes
+```java
+USE *
+FROM Persons
+RETURN
+```
+```java
+USE Name,Gender,Age
+FROM Persons
+RETURN
+```
+```java
+USE Name,Gender,Age
+FROM Persons
+MUST
+    BIGGER(2,18) AND
+    1(Female)
+RETURN
+```
+```java
+USE * FROM Persons
+MUST BETWEEN(3,18,45) AND 0(*.ale)
+RETURN
+```
+```java
+USE Persons, Persons, Persons
+ORDERBY 0
+RETURN
+```
+```java
+USE Salary
+FROM Persons
+GROUPBY 0
+RETURN
+```
