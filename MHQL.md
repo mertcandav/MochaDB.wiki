@@ -106,6 +106,16 @@ Equal to ``AS`` command of SQL.<br>
 
 ---
 
+### Special
+- ```@``` <br>
+Specifies the target point of the command. If not specified, it is set to tables by default.<br>
+<b>Examples</b><br>
+```@TABLES USE * RETURN``` <br>
+```@SECTORS USE * RETURN``` <br>
+```@SECTORS USE Admin,Moderator RETURN```
+
+---
+
 ### Functions
 
 - ```BETWEEN``` <br>
@@ -176,6 +186,7 @@ MUST
 RETURN
 ```
 ```java
+@TABLES
 USE * FROM Persons
 MUST BETWEEN(3,18,45) AND 0(*.ale)
 RETURN
@@ -189,5 +200,17 @@ RETURN
 USE Salary
 FROM Persons
 GROUPBY 0
+RETURN
+```
+```java
+@SECTORS
+USE *
+RETURN
+```
+```java
+@SECTORS
+USE *
+MUST 0(NumberKey.*)
+ORDERBY 0
 RETURN
 ```
