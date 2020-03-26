@@ -40,6 +40,12 @@ Allows you to get the areas to be used. To get the table itself completely, it i
 ```USE Persons.ID, Persons.Name RETURN```: Returns 'ID' and 'Name' columns content from 'Persons' tables. <br>
 ```USE Persons, Persons RETURN```: Returns the 'Persons' table by integrating it twice in the same table.
 
+- ```SELECT``` <br>
+Unlike the USE keyword, it is used to get content carriers, not content. "MUST", "ORDERBY" and "GROUPBY" keywords cannot be used. It realizes the selection not with direct names but with Regex queries.<br>
+<b>Examples</b><br>
+```SELECT RETURN```: Returns all tables. <br>
+```SELECT P.* RETURN```: Returns only tables if name of starts with 'P'. <br>
+
 <br>
 
 - ```ASC``` <br>
@@ -212,5 +218,10 @@ RETURN
 USE *
 MUST 0(NumberKey.*)
 ORDERBY 0
+RETURN
+```
+```java
+@SECTORS
+SELECT A.*
 RETURN
 ```
