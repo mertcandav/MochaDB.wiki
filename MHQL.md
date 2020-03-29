@@ -120,6 +120,13 @@ Specifies the target point of the command. If not specified, it is set to tables
 ```@SECTORS USE * RETURN``` <br>
 ```@SECTORS USE Admin,Moderator RETURN```
 
+<br>
+
+- Multitags <br>
+You can target multiple areas with Multitag. However, you can only make multiple tags with the SELECT keyword.<br>
+<b>Examples</b><br>
+```@TABLES @SECTORS @STACKS SELECT RETURN```
+
 ---
 
 ### Functions
@@ -223,5 +230,17 @@ RETURN
 ```java
 @SECTORS
 SELECT A.*
+RETURN
+```
+```java
+@TABLES
+@STACKS
+@SECTORS
+SELECT
+RETURN
+```
+```java
+@TABLES @STACKS @SECTORS
+SELECT [A-Z]
 RETURN
 ```
