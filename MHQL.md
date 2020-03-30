@@ -32,6 +32,15 @@ It is written alone at the end of the command.<br>
 
 <br>
 
+- ``REMOVE`` <br>
+It performs the deletion. It can only be used with the ``SELECT`` keyword.<br>
+It is written alone at the end of the command.<br>
+<b>Examples</b><br>
+```SELECT "" REMOVE``` <br>
+```@SECTORS SELECT "" REMOVE```
+
+<br>
+
 - ```USE``` <br>
 Allows you to get the areas to be used. To get the table itself completely, it is necessary to specify the name of the table by separating it with a period to get the column. Name conflicts are ignored. For this reason, you can print the same table twice and print it out as a single table, and combine the columns of the different tables in a single table. If the rows do not match, empty string data is assigned to the data of that column regardless of the data type.<br>
 <b>Examples</b><br>
@@ -41,22 +50,22 @@ Allows you to get the areas to be used. To get the table itself completely, it i
 ```USE Persons, Persons RETURN```: Returns the 'Persons' table by integrating it twice in the same table.
 
 - ```SELECT``` <br>
-Unlike the USE keyword, it is used to get content carriers, not content. "MUST", "ORDERBY" and "GROUPBY" keywords cannot be used. It realizes the selection not with direct names but with Regex queries.<br>
+Unlike the ``USE`` keyword, it is used to get content carriers, not content. ``MUST``, ``ORDERBY`` and ``GROUPBY`` keywords cannot be used. It realizes the selection not with direct names but with Regex queries.<br>
 <b>Examples</b><br>
-```SELECT RETURN```: Returns all tables. <br>
-```SELECT P.* RETURN```: Returns only tables if name of starts with 'P'. <br>
+```SELECT "" RETURN```: Returns all tables. <br>
+```SELECT "P.*" RETURN```: Returns only tables if name of starts with 'P'. <br>
 
 <br>
 
 - ```ASC``` <br>
-It can only be used next to the ORDERBY keyword. It means increasing order from small to large.<br>
+It can only be used next to the ``ORDERBY`` keyword. It means increasing order from small to large.<br>
 <b>Examples</b><br>
 ```USE Persons ORDERBY ASC 1 RETURN```
 
 <br>
 
 - ```DESC``` <br>
-Can only be used next to the keyword ORDERBY. It means the descending order from large to small.<br>
+Can only be used next to the keyword ``ORDERBY``. It means the descending order from large to small.<br>
 <b>Examples</b><br>
 ```USE Persons ORDERBY DESC 1 RETURN```
 
@@ -81,7 +90,7 @@ Like ``WHERE`` command of SQL. The style of writing is different.
 <br>
 
 - ```AND``` <br>
-It can only be used alongside "MUST". Indicates that there is another condition.<br>
+It can only be used alongside ``MUST``. Indicates that there is another condition.<br>
 <b>Examples</b><br>
 ```USE Persons MUST 0(Mike) AND 3(Male|Female) RETURN``` <br>
 ```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(18|19|20) ORDERBY 1 RETURN```
@@ -90,7 +99,7 @@ It can only be used alongside "MUST". Indicates that there is another condition.
 
 - ```GROUPBY``` <br>
 Like ``GROUPBY`` command of SQL. The style of writing is different.<br>
-It groups the data according to the specified index in the "Datas" column and returns the number of that data in the "Count" column.<br>
+It groups the data according to the specified index in the ``Datas`` column and returns the number of that data in the ``Count`` column.<br>
 <b>Examples</b><br>
 ```USE Persons MUST 0(m.*|z.*) AND 3(Male|Female) GROUPBY 0 RETURN``` <br>
 ```USE Persons.Name, Persons.Age GROUPBY 1 RETURN```
@@ -123,7 +132,7 @@ Specifies the target point of the command. If not specified, it is set to tables
 <br>
 
 - Multitags <br>
-You can target multiple areas with Multitag. However, you can only make multiple tags with the SELECT keyword.<br>
+You can target multiple areas with Multitag. However, you can only make multiple tags with the ``SELECT`` keyword.<br>
 <b>Examples</b><br>
 ```@TABLES @SECTORS @STACKS SELECT RETURN```
 
@@ -229,18 +238,18 @@ RETURN
 ```
 ```java
 @SECTORS
-SELECT A.*
+SELECT "A.*"
 RETURN
 ```
 ```java
 @TABLES
 @STACKS
 @SECTORS
-SELECT
-RETURN
+SELECT ""
+REMOVE
 ```
 ```java
 @TABLES @STACKS @SECTORS
-SELECT [A-Z]
-RETURN
+SELECT "[A-Z]"
+REMOVE
 ```
