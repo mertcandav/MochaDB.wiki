@@ -210,6 +210,26 @@ Commands that can be run only. they are not commands that return values.
        <td><strong>FILESYSTEM_CREATEDIRECTORY</strong>:Path:Name</td>
        <td width="100%">Create new empty directory in file system.</td>
     </tr>
+    <tr>
+       <td><strong>REMOVETABLEATTRIBUTE</strong>:TableName:AttributeName</td>
+       <td width="100%">Remove attribute from table by name.</td>
+    </tr>
+    <tr>
+       <td><strong>REMOVESECTORATTRIBUTE</strong>:SectorName:AttributeName</td>
+       <td width="100%">Remove attribute from sector by name.</td>
+    </tr>
+    <tr>
+       <td><strong>REMOVESTACKATTRIBUTE</strong>:StackName:AttributeName</td>
+       <td width="100%">Remove attribute from stack by name.</td>
+    </tr>
+    <tr>
+       <td><strong>REMOVESTACKITEMATTRIBUTE</strong>:StackName:Path:AttributeName</td>
+       <td width="100%">Remove attribute from stack item by name.</td>
+    </tr>
+    <tr>
+       <td><strong>REMOVECOLUMNATTRIBUTE</strong>:TableName:ColumnName:AttributeName</td>
+       <td width="100%">Remove attribute from column by name.</td>
+    </tr>
 </table>
 
 <br>
@@ -346,6 +366,46 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td width="100%">Returns data by index.</td>
     </tr>
     <tr>
+       <td><strong>GETTABLEATTRIBUTES</strong>:TableName</td>
+       <td width="100%">Returns attributes from table.</td>
+    </tr>
+    <tr>
+       <td><strong>GETSECTORATTRIBUTES</strong>:SectorName</td>
+       <td width="100%">Returns attributes from sector.</td>
+    </tr>
+    <tr>
+       <td><strong>GETSTACKATTRIBUTES</strong>:StackName</td>
+       <td width="100%">Returns attributes from stack.</td>
+    </tr>
+    <tr>
+       <td><strong>GETSTACKITEMATTRIBUTES</strong>:StackName:Path</td>
+       <td width="100%">Returns attributes from stack item.</td>
+    </tr>
+    <tr>
+       <td><strong>GETCOLUMNATTRIBUTES</strong>:TableName:ColumnName</td>
+       <td width="100%">Returns attributes from column.</td>
+    </tr>
+    <tr>
+       <td><strong>GETTABLEATTRIBUTE</strong>:TableName:AttributeName</td>
+       <td width="100%">Returns attribute from table by name.</td>
+    </tr>
+    <tr>
+       <td><strong>GETSECTORATTRIBUTE</strong>:SectorName:AttributeName</td>
+       <td width="100%">Returns attribute from sector by name.</td>
+    </tr>
+    <tr>
+       <td><strong>GETSTACKATTRIBUTE</strong>:StackName:AttributeName</td>
+       <td width="100%">Returns attribute from stack by name.</td>
+    </tr>
+    <tr>
+       <td><strong>GETSTACKITEMATTRIBUTE</strong>:StackName:Path:AttributeName</td>
+       <td width="100%">Returns attribute from stack item by name.</td>
+    </tr>
+    <tr>
+       <td><strong>GETCOLUMNATTRIBUTE</strong>:TableName:ColumnName:AttributeName</td>
+       <td width="100%">Returns attribute from column by name.</td>
+    </tr>
+    <tr>
        <td><strong>GETCOLUMNDATATYPE</strong>:TableName:ColumnName</td>
        <td width="100%">Returns data type of column.</td>
     </tr>
@@ -395,6 +455,25 @@ They are commands that return a value. They are returned as "object", Dynamic co
     <tr>
        <td><strong>#FILESYSTEM_REMOVEFILE</strong>:Path</td>
        <td width="100%">Remove file from file system and returns result.</td>
+    </tr>
+       <td><strong>#REMOVETABLEATTRIBUTE</strong>:TableName:AttributeName</td>
+       <td width="100%">Remove attribute from table by name and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#REMOVESECTORATTRIBUTE</strong>:SectorName:AttributeName</td>
+       <td width="100%">Remove attribute from sector by name and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#REMOVESTACKATTRIBUTE</strong>:StackName:AttributeName</td>
+       <td width="100%">Remove attribute from stack by name and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#REMOVESTACKITEMATTRIBUTE</strong>:StackName:Path:AttributeName</td>
+       <td width="100%">Remove attribute from stack item by name and returns result.</td>
+    </tr>
+    <tr>
+       <td><strong>#REMOVECOLUMNATTRIBUTE</strong>:TableName:ColumnName:AttributeName</td>
+       <td width="100%">Remove attribute from column by name and returns result.</td>
     </tr>
 </table>
 
