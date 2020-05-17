@@ -90,7 +90,7 @@ Like ``WHERE`` command of SQL. The style of writing is different.
 <br>
 
 - ```END``` <br>
-It can only be used alongside ``END``. Reports that MUST is over, it is written at the end of all conditions.<br>
+It can only be used alongside ``MUST``. Reports that MUST is over, it is written at the end of all conditions.<br>
 <b>Examples</b><br>
 ```USE Persons MUST 0(Mike) AND 3(Male|Female) END RETURN``` <br>
 ```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(18|19|20) END ORDERBY 1 RETURN```
