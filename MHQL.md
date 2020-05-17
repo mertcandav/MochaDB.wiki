@@ -84,16 +84,26 @@ Item index must be declared. (Index logic, 0 represents the first item.)<br>
 Like ``WHERE`` command of SQL. The style of writing is different.
 <br>The column is specified and a regex query is written in parentheses.<br>
 <b>Examples</b><br>
-```USE Persons MUST 0(Mike) RETURN``` <br>
-```USE Persons.Name, Persons.Age MUST 1(18|19|20) ORDERBY 1 RETURN```
+```USE Persons MUST 0(Mike) END RETURN``` <br>
+```USE Persons.Name, Persons.Age MUST 1(18|19|20) END ORDERBY 1 RETURN```
+
+<br>
+
+- ```END``` <br>
+It can only be used alongside ``END``. Reports that MUST is over, it is written at the end of all conditions.<br>
+<b>Examples</b><br>
+```USE Persons MUST 0(Mike) AND 3(Male|Female) END RETURN``` <br>
+```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(18|19|20) END ORDERBY 1 RETURN```
+
+<br>
 
 <br>
 
 - ```AND``` <br>
 It can only be used alongside ``MUST``. Indicates that there is another condition.<br>
 <b>Examples</b><br>
-```USE Persons MUST 0(Mike) AND 3(Male|Female) RETURN``` <br>
-```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(18|19|20) ORDERBY 1 RETURN```
+```USE Persons MUST 0(Mike) AND 3(Male|Female) END RETURN``` <br>
+```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(18|19|20) END ORDERBY 1 RETURN```
 
 <br>
 
@@ -101,7 +111,7 @@ It can only be used alongside ``MUST``. Indicates that there is another conditio
 Like ``GROUPBY`` command of SQL. The style of writing is different.<br>
 It groups the data according to the specified index in the ``Datas`` column and returns the number of that data in the ``Count`` column.<br>
 <b>Examples</b><br>
-```USE Persons MUST 0(m.*|z.*) AND 3(Male|Female) GROUPBY 0 RETURN``` <br>
+```USE Persons MUST 0(m.*|z.*) AND 3(Male|Female) END GROUPBY 0 RETURN``` <br>
 ```USE Persons.Name, Persons.Age GROUPBY 1 RETURN```
 
 <br>
@@ -144,7 +154,7 @@ You can target multiple areas with Multitag. However, you can only make multiple
 Equal to ``BETWEEN`` command of SQL. The style of writing is different.<br>
 Returns a specified numerical range condition. The data of the column in which it is used must contain a numerical value.<br>It is written as ``BETWEEN(columnindex,range1,range2)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST BETWEEN(1,18,35) RETURN```
+```USE Persons.Name,Persons.Age MUST BETWEEN(1,18,35) END RETURN```
 
 <br>
 
@@ -152,7 +162,7 @@ Returns a specified numerical range condition. The data of the column in which i
 Returns a specified numerical bigger and equal condition. The data of the column in which it is used must contain a numerical value.<br>
 It is written as ``BIGGER(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST BIGGER(1,18) RETURN```
+```USE Persons.Name,Persons.Age MUST BIGGER(1,18) END RETURN```
 
 <br>
 
@@ -160,7 +170,7 @@ It is written as ``BIGGER(columnindex,value)``.<br>
 Returns a specified numerical lower and equal condition. The data of the column in which it is used must contain a numerical value.<br>
 It is written as ``LOWER(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST LOWER(1,17) RETURN```
+```USE Persons.Name,Persons.Age MUST LOWER(1,17) END RETURN```
 
 <br>
 
@@ -168,7 +178,7 @@ It is written as ``LOWER(columnindex,value)``.<br>
 Returns a specified numerical equal to condition. The data of the column in which it is used must contain a numerical value.<br>
 It is written as ``EQUAL(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST EQUAL(1,18) RETURN```
+```USE Persons.Name,Persons.Age MUST EQUAL(1,18) END RETURN```
 
 <br>
 
@@ -176,7 +186,7 @@ It is written as ``EQUAL(columnindex,value)``.<br>
 "Does it start with ...?" Returns the condition.<br>
 It is written as ``STARTW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST STARTW(0,M) RETURN```
+```USE Persons.Name,Persons.Age MUST STARTW(0,M) END RETURN```
 
 <br>
 
@@ -184,7 +194,7 @@ It is written as ``STARTW(columnindex,value)``.<br>
 "Does it end with ...?" Returns the condition.<br>
 It is written as ``ENDW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST ENDW(0,lia) RETURN```
+```USE Persons.Name,Persons.Age MUST ENDW(0,lia) END RETURN```
 
 ---
 
@@ -205,12 +215,13 @@ FROM Persons
 MUST
     BIGGER(2,18) AND
     1(Female)
+END
 RETURN
 ```
 ```java
 @TABLES
 USE * FROM Persons
-MUST BETWEEN(3,18,45) AND 0(*.ale)
+MUST BETWEEN(3,18,45) AND 0(*.ale) END
 RETURN
 ```
 ```java
@@ -232,7 +243,7 @@ RETURN
 ```java
 @SECTORS
 USE *
-MUST 0(NumberKey.*)
+MUST 0(NumberKey.*) END
 ORDERBY 0
 RETURN
 ```
