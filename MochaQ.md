@@ -43,6 +43,10 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Reset the table.</td>
     </tr>
     <tr>
+       <td><strong>CLEARROWS</strong>:TableName</td>
+       <td width="100%">Clear all rows of table.</td>
+    </tr>
+    <tr>
        <td><strong>CREATEMOCHA</strong>:FullPath</td>
        <td width="100%">Create new MochaDB in directory.</td>
     </tr>
