@@ -30,6 +30,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/mertcandav/MochaDB/wiki/MochaFile">MochaFile</a>
 
 ### Querying
+- <a href="https://github.com/mertcandav/MochaDB/wiki/MochaDbCommand">MochaDbCommand</a>
 - <a href="https://github.com/mertcandav/MochaDB/wiki/MHQL">MHQL</a>
 - <a href="https://github.com/mertcandav/MochaDB/wiki/MochaQuery">MochaQuery<a/>
 - <a href="https://github.com/mertcandav/MochaDB/wiki/MochaQ">MochaQ</a>
