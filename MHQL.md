@@ -10,14 +10,23 @@ Objects are located in the ```MochaDB.Mhql``` namespace. They are run in the cod
 var command = new MochaDbCommand("USE Persons RETURN",db);
 var table = command.ExecuteScalar() as MochaTableResult;
 ```
----
+For detail: <a href="https://github.com/mertcandav/MochaDB/wiki/MochaDbCommand">MochaDbCommand</a>
+> With the ``Querying`` namespace, you can add MochaDbCommand functions directly to MochaDatabase.
+
+# 
 
 #### Comments
-To indicate a comment, comments must be written between the characters ``/*`` and ``*/``. Comments are assumed not to exist in the command.<br>
+To indicate a comment, comments must be written between the characters ``/*`` and ``*/``. Written between ``/*`` and ``*/``  can be used with multiple lines. ``//`` should be used for single line comments. It is valid from the place where ``//`` is used until the end of the line. Comments are assumed not to exist in the command.<br>
 #### Examples
 ```java
 USE * /* Select all columns from table. */
 FROM Persons /*From Persons table.*/
+RETURN
+```
+```java
+// Author: Mertcan Davulcu
+USE *
+FROM Persons
 RETURN
 ```
 
