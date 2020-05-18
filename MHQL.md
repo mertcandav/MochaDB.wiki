@@ -58,6 +58,8 @@ Allows you to get the areas to be used. To get the table itself completely, it i
 ```USE Persons.ID, Persons.Name RETURN```: Returns 'ID' and 'Name' columns content from 'Persons' tables. <br>
 ```USE Persons, Persons RETURN```: Returns the 'Persons' table by integrating it twice in the same table.
 
+<br>
+
 - ```SELECT``` <br>
 Unlike the ``USE`` keyword, it is used to get content carriers, not content. ``MUST``, ``ORDERBY`` and ``GROUPBY`` keywords cannot be used. It realizes the selection not with direct names but with Regex queries.<br>
 <b>Examples</b><br>
@@ -106,8 +108,6 @@ It can only be used alongside ``MUST``. Reports that MUST is over, it is written
 
 <br>
 
-<br>
-
 - ```AND``` <br>
 It can only be used alongside ``MUST``. Indicates that there is another condition.<br>
 <b>Examples</b><br>
@@ -138,7 +138,7 @@ Equal to ``AS`` command of SQL.<br>
 <b>Examples</b><br>
 ```USE Name AS Name of persons, Age AS Age of persons FROM Persons RETURN```
 
----
+# 
 
 ### Special
 - ```@``` <br>
@@ -155,7 +155,7 @@ You can target multiple areas with Multitag. However, you can only make multiple
 <b>Examples</b><br>
 ```@TABLES @SECTORS @STACKS SELECT "" RETURN```
 
----
+# 
 
 ### Functions
 
@@ -205,7 +205,7 @@ It is written as ``ENDW(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST ENDW(0,lia) END RETURN```
 
----
+# 
 
 ### Example codes
 ```java
