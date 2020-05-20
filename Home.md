@@ -12,6 +12,9 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 - <a href="https://github.com/mertcandav/MochaDB/wiki/MochaProvider">MochaProvider</a>
     - <a href="https://github.com/mertcandav/MochaDB/wiki/MochaProviderAttribute">MochaProviderAttribute</a>
 
+### Rules
+- <a href="https://github.com/mertcandav/MochaDB/wiki/Naming-conventions">Naming conventions</a>
+
 ### Data modeling
 - <a href="https://github.com/mertcandav/MochaDB/wiki/Data-Types">Data Types</a>
 - <a href="https://github.com/mertcandav/MochaDB/wiki/MochaTable">MochaTable</a>
