@@ -1,8 +1,8 @@
 ### Examples
 
-It takes the first letter of their name "M".
+Retrieves tables starting with the letter "M".
 ```C#
-MochaDatabase db = new MochaDatabase("path=.\\mydb.mochadb");
+MochaDatabase db = new MochaDatabase("path=.\\mydb.mhdb");
 var datas =
     from value in db.GetDatas("Personels","Name")
     where value.ToString()[0] == 'M'
@@ -13,7 +13,7 @@ var datas =
 
 It takes records between the ages of 18 and 30 and ranks from small to large.
 ```C#
-MochaDatabase db = new MochaDatabase("path=.\\mydb.mochadb");
+MochaDatabase db = new MochaDatabase("path=.\\mydb.mhdb");
 MochaTable personels = (MochaResult<MochaTable>)db.GetTable("Personels");
 var datas =
     from value in personels.Rows
