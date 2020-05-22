@@ -1,16 +1,16 @@
-MochaQuery Allows you to process MochaQ queries.<br>
-The database must be set as the base and the MochaDatabase must be connected to a database.
+``MochaQuery`` Allows you to process MochaQ queries.<br>
+The database must be set as the base and the ``MochaDatabase`` must be connected to a database.
 
 ### Examples
-Creates a new MochaQuery and creates a MochaDatabase and adds a reference.
+Creates a new ``MochaQuery`` and creates a ``MochaDatabase`` and adds a reference.
 ```C#
-MochaQuery query = new MochaQuery(new MochaDatabase("path=.\\mydb.mochadb"));
+MochaQuery query = new MochaQuery(new MochaDatabase("path=.\\mydb.mhdb"));
 ```
 <br>
 
 <strong>WARNING</strong><br>
 It can be dangerous when it is not necessary to create it normally.<br>
-It requires you to have the MochaDatabase object, but remember, the "Query" property of the MochaDatabase object already returns a MochaQuery object that is mapped to it.
+It requires you to have the ``MochaDatabase`` object, but remember, the ``Query`` property of the ``MochaDatabase`` object already returns a ``MochaQuery`` object that is mapped to it.
 
 <br>
 
