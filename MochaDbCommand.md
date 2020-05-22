@@ -4,7 +4,7 @@ The database must be set as the base and the MochaDatabase must be connected to 
 ### Examples
 Creates a new MochaQuery and creates a MochaDatabase and adds a reference.
 ```C#
-MochaDatabase db = new MochaDatabase("path=.\\mydb.mochadb");
+MochaDatabase db = new MochaDatabase("path=.\\mydb.mhdb");
 MochaDbCommand query = new MochaDbCommand("USE * RETURN",db);
 ```
 
@@ -38,7 +38,7 @@ while(results.Read()) {
     </tr>
     <tr>
         <td><strong>ExecuteReader()</strong></td>
-        <td width="100%">Returns all incoming data with ``MochaReader``. It should be used in queries with the possibility of more than one data.</td>
+        <td width="100%">Returns all incoming data with 'MochaReader'. It should be used in queries with the possibility of more than one data.</td>
     </tr>
     <tr>
         <td><strong>ExecuteCommand()</strong></td>
