@@ -2,9 +2,9 @@ Connection strings are used for connections. They are processed by MochaProvider
 
 ### Examples
 ```C#
-"Path = .\\Databases\\Personels.mochadb"
-"Path = .\\Databases\\Personels.mochadb; Password=1234"
-"Password= 1234;Path =.\\Databases\\Personels.mochadb; AutoConnect= True"
+"Path = .\\Databases\\Personels.mhdb"
+"Path = .\\Databases\\Personels; Password=1234"
+"Password= 1234;Path =.\\Databases\\Personels.mhdb; AutoConnect= True"
 ```
 <br>
 
@@ -17,7 +17,7 @@ If more than one attribute is defined, the attributes are ';' should be separate
 <table border="1">
     <tr>
         <td width="15%"><strong>Name</strong></td>
-        <td width="74.2%"><strong>Function</strong></td>
+        <td width="75%"><strong>Function</strong></td>
         <td width="20%"><strong>Value Type</strong></td>
     </tr>
     <tr>
@@ -61,7 +61,7 @@ Functions are simple and easy-to-use alternatives that you can use to make your 
 You can only use the this function in the "Path" attribute. Returns the location where the script file is accessed. The subcount parameter, on the other hand, is the number that indicates how many times to go to a higher directory. If you want to get the location directly accessed, you can write "0". If it is not specified at all, the function is not recognized and may affect "Path" attribute's content as it may cause an error.
 <br><b>Examples</b><br>
 ```>SOURCEDIR<0```: Function is returns ```C:\Users\user\Desktop``` <br>
-```Provider >SOURCEDIR<3\testdocs\testdb.mochadb``` -- Returns: ```C:\``` <br>
-```Provider >SOURCEDIR<0\testdocs\testdb.mochadb``` -- Returns: ```C:\Users\user\Desktop``` <br>
-```Provider >SOURCEDIR<1\testdocs\testdb.mochadb``` -- Returns: ```C:\Users\user``` <br>
-```Provider >SOURCEDIR<\testdocs\testdb.mochadb``` -- Output path: ```>SOURCEDIR<\testdocs\testdb.mochadb```
+```Provider >SOURCEDIR<3\testdocs\testdb.mhdb``` -- Returns: ```C:\``` <br>
+```Provider >SOURCEDIR<0\testdocs\testdb.mhdb``` -- Returns: ```C:\Users\user\Desktop``` <br>
+```Provider >SOURCEDIR<1\testdocs\testdb.mhdb``` -- Returns: ```C:\Users\user``` <br>
+```Provider >SOURCEDIR<\testdocs\testdb.mhdb``` -- Output path: ```>SOURCEDIR<\testdocs\testdb.mhdb```
