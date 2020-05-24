@@ -14,6 +14,7 @@ Welcome to the MochaDB wiki. Here's how you can use MochaDB and other things.
 
 ### Rules
 - <a href="https://github.com/mertcandav/MochaDB/wiki/Naming-conventions">Naming conventions</a>
+- <a href="https://github.com/mertcandav/MochaDB/wiki/Value-conventions">Value convetions</a>
 
 ### Data modeling
 - <a href="https://github.com/mertcandav/MochaDB/wiki/Data-Types">Data Types</a>
