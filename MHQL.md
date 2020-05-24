@@ -209,6 +209,22 @@ It is written as ``ENDW(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $ENDW(0,lia) END RETURN```
 
+<br>
+
+- ```CONTAINS``` <br>
+Does it include? Returns the condition.<br>
+It is written as ``CONTAINS(columnindex,value)``.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST $CONTAINS(0,il) END RETURN```
+
+<br>
+
+- ```NOTCONTAINS``` <br>
+Doesn't it include? Returns the condition.<br>
+It is written as ``NOTCONTAINS(columnindex,value)``.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST $NOTCONTAINS(0,a) END RETURN```
+
 # 
 
 ### Example codes
