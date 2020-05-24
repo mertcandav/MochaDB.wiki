@@ -60,6 +60,23 @@ Allows you to get the areas to be used. To get the table itself completely, it i
 
 <br>
 
+- ```AS``` <br>
+Equal to ``AS`` command of SQL.<br>
+<b>Examples</b><br>
+```USE Name AS Name of persons, Age AS Age of persons FROM Persons RETURN```
+
+<br>
+
+- ```FROM``` <br>
+    > If ``FROM`` is used, column name can be used instead of index in regex queries.
+
+    Equal to ``FROM`` command of SQL. Tables cannot be combined when used!<br>
+    <b>Examples</b><br>
+    ```USE * FROM Persons RETURN``` <br>
+    ```USE Name,Age FROM Persons RETURN```
+
+<br>
+
 - ```SELECT``` <br>
 Unlike the ``USE`` keyword, it is used to get content carriers, not content. ``MUST``, ``ORDERBY`` and ``GROUPBY`` keywords cannot be used. It realizes the selection not with direct names but with Regex queries.<br>
 <b>Examples</b><br>
@@ -123,21 +140,6 @@ It groups the data according to the specified index in the ``Datas`` column and 
 ```USE Persons MUST 0(m.*|z.*) AND 3(Male|Female) END GROUPBY 0 RETURN``` <br>
 ```USE Persons.Name, Persons.Age GROUPBY 1 RETURN```
 
-<br>
-
-- ```FROM``` <br>
-Equal to ``FROM`` command of SQL. Tables cannot be combined when used!<br>
-<b>Examples</b><br>
-```USE * FROM Persons RETURN``` <br>
-```USE Name,Age FROM Persons RETURN```
-
-<br>
-
-- ```AS``` <br>
-Equal to ``AS`` command of SQL.<br>
-<b>Examples</b><br>
-```USE Name AS Name of persons, Age AS Age of persons FROM Persons RETURN```
-
 # 
 
 ### Special
@@ -159,11 +161,13 @@ You can target multiple areas with Multitag. However, you can only make multiple
 
 ### Functions
 
+> When writing functions, ``$`` should be put in front of them.
+
 - ```BETWEEN``` <br>
 Equal to ``BETWEEN`` command of SQL. The style of writing is different.<br>
 Returns a specified numerical range condition. The data of the column in which it is used must contain a numerical value.<br>It is written as ``BETWEEN(columnindex,range1,range2)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST BETWEEN(1,18,35) END RETURN```
+```USE Persons.Name,Persons.Age MUST $BETWEEN(1,18,35) END RETURN```
 
 <br>
 
@@ -171,7 +175,7 @@ Returns a specified numerical range condition. The data of the column in which i
 Returns a specified numerical bigger and equal condition. The data of the column in which it is used must contain a numerical value.<br>
 It is written as ``BIGGER(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST BIGGER(1,18) END RETURN```
+```USE Persons.Name,Persons.Age MUST $BIGGER(1,18) END RETURN```
 
 <br>
 
@@ -179,7 +183,7 @@ It is written as ``BIGGER(columnindex,value)``.<br>
 Returns a specified numerical lower and equal condition. The data of the column in which it is used must contain a numerical value.<br>
 It is written as ``LOWER(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST LOWER(1,17) END RETURN```
+```USE Persons.Name,Persons.Age MUST $LOWER(1,17) END RETURN```
 
 <br>
 
@@ -187,7 +191,7 @@ It is written as ``LOWER(columnindex,value)``.<br>
 Returns a specified numerical equal to condition. The data of the column in which it is used must contain a numerical value.<br>
 It is written as ``EQUAL(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST EQUAL(1,18) END RETURN```
+```USE Persons.Name,Persons.Age MUST $EQUAL(1,18) END RETURN```
 
 <br>
 
@@ -195,7 +199,7 @@ It is written as ``EQUAL(columnindex,value)``.<br>
 "Does it start with ...?" Returns the condition.<br>
 It is written as ``STARTW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST STARTW(0,M) END RETURN```
+```USE Persons.Name,Persons.Age MUST $STARTW(0,M) END RETURN```
 
 <br>
 
@@ -203,7 +207,7 @@ It is written as ``STARTW(columnindex,value)``.<br>
 "Does it end with ...?" Returns the condition.<br>
 It is written as ``ENDW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST ENDW(0,lia) END RETURN```
+```USE Persons.Name,Persons.Age MUST $ENDW(0,lia) END RETURN```
 
 # 
 
@@ -222,15 +226,15 @@ RETURN
 USE Name,Gender,Age
 FROM Persons
 MUST
-    BIGGER(2,18) AND
-    1(Female)
+    $BIGGER(2,18) AND
+    Gender(Female)
 END
 RETURN
 ```
 ```java
 @TABLES
 USE * FROM Persons
-MUST BETWEEN(3,18,45) AND 0(*.ale) END
+MUST $BETWEEN(3,18,45) AND 0(*.ale) END
 RETURN
 ```
 ```java
