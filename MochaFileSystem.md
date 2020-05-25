@@ -9,7 +9,7 @@ If you are familiar, you are unlikely to have difficulty understanding.
 ### Examples
 Creates a new MochaFileSystem and creates a MochaDatabase and adds a reference.
 ```C#
-MochaDatabase database = new MochaDatabase(".\\MyDatabase.mochadb");
+MochaDatabase database = new MochaDatabase(".\\MyDatabase.mhdb");
 MochaFileSystem filesystem = new MochaFileSystem(database);
 ```
 <br>
@@ -23,8 +23,10 @@ It requires you to have the MochaDatabase object, but remember, the "FileSystem"
 ### FileSystem use examples
 Upload png file and get from filesystem for set to picturebox's image.
 ```C#
-database.FileSystem.UploadFile(".\\Pictures\\Avatar.png","C/AppDocuments/Pictures/Avatar.png");
-pictureBox1.Image = Image.FromStream(database.FileSystem.GetFile("C/AppDocuments/Pictures/Avatar.png").Value.Stream)
+database.FileSystem.UploadFile(".\\Pictures\\Avatar.png",
+    "C/AppDocuments/Pictures/Avatar.png");
+pictureBox1.Image = Image.FromStream(
+    database.FileSystem.GetFile("C/AppDocuments/Pictures/Avatar.png").Value.Stream)
 ```
 
 Upload txt file and get from filesystem for set to string variable.
