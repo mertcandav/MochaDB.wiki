@@ -264,6 +264,27 @@ It is written as ``NOTCONTAINS(columnindex,value)``.<br>
 
 # 
 
+### Operators
+> Column names or indexes, and columns can also be compared.
+
+#### Equal</b> ( ``==`` )<br>
+It controls equality. It is written between two values.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST 1 == "18" END RETURN```<br>
+```USE ID, Name FROM Persons MUST ID == '1' END RETURN```<br>
+```USE ID, Name FROM Persons MUST ID == Name END RETURN```<br>
+
+<br>
+
+#### NotEqual</b> ( ``!=`` )<br>
+Checks for inequality. It is written between two values.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST 1 != "18" END RETURN```<br>
+```USE ID, Name FROM Persons MUST ID != '1' END RETURN```<br>
+```USE ID, Name FROM Persons MUST ID != Name END RETURN```<br>
+
+# 
+
 ### Example codes
 ```java
 USE *
