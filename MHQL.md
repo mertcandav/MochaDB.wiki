@@ -15,7 +15,7 @@ For detail: <a href="https://github.com/mertcandav/MochaDB/wiki/MochaDbCommand">
 
 # 
 
-#### Comments
+### Comments
 To indicate a comment, comments must be written between the characters ``/*`` and ``*/``. Written between ``/*`` and ``*/``  can be used with multiple lines. ``//`` should be used for single line comments. It is valid from the place where ``//`` is used until the end of the line. Comments are assumed not to exist in the command.<br>
 #### Examples
 ```java
@@ -29,6 +29,43 @@ USE *
 FROM Persons
 RETURN
 ```
+
+# 
+
+### Data types
+
+#### Char
+Char is It does not differ from programming languages.<br>
+They are written in single quotes. As: ``'M'``
+They can only be single characters.<br><br>
+Some special characters are indicated by escape sequences.<br>
+For example, to add single quote into the array. As: ``'\''``<br>
+Result: ``'``<br>
+
+```
+|| Escape Sequences ||
+
+\\  Backslash
+\'  Single quote
+\"  Double quote
+\n  ASCII Linefeed / New Line
+\r  ASCII Carriage Return
+\b  ASCII Backspace
+\f  ASCII Formfeed
+\t  ASCII Horizontal Tab
+\v  ASCII Vertical Tab
+\a  ASCII Bell
+```
+
+#### String
+String values ​​are formed by combining more than one char. It does not differ from programming languages.<br>
+They are written in double quotes. As: ``"Hello, my name is Mertcan Davulcu"``
+
+Some special characters are indicated by escape sequences. Just like chars.<br>
+For example, to add double quotes into the array. As: ``"My name is \"Mertcan Davulcu\""``<br>
+Result: ``My name is "Mertcan Davulcu"``
+
+# 
 
 ### Keywords
 - ``RETURN`` <br>
