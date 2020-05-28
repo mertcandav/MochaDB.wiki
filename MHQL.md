@@ -41,15 +41,6 @@ It is written alone at the end of the command.<br>
 
 <br>
 
-- ``REMOVE`` <br>
-It performs the deletion. It can only be used with the ``SELECT`` keyword.<br>
-It is written alone at the end of the command.<br>
-<b>Examples</b><br>
-```SELECT "" REMOVE``` <br>
-```@SECTORS SELECT "" REMOVE```
-
-<br>
-
 - ```USE``` <br>
 Allows you to get the areas to be used. To get the table itself completely, it is necessary to specify the name of the table by separating it with a period to get the column. Name conflicts are ignored. For this reason, you can print the same table twice and print it out as a single table, and combine the columns of the different tables in a single table. If the rows do not match, empty string data is assigned to the data of that column regardless of the data type.<br>
 <b>Examples</b><br>
@@ -78,10 +69,19 @@ Equal to ``AS`` command of SQL.<br>
 <br>
 
 - ```SELECT``` <br>
-Unlike the ``USE`` keyword, it is used to get content carriers, not content. ``MUST``, ``ORDERBY`` and ``GROUPBY`` keywords cannot be used. It realizes the selection not with direct names but with Regex queries.<br>
+Unlike the ``USE`` keyword, it is used to get content carriers, not content. ``MUST``, ``ORDERBY`` and ``GROUPBY`` keywords cannot be used. It realizes the selection not with direct names but with Regex queries. Regex queries are written in parentheses.<br>
 <b>Examples</b><br>
-```SELECT "" RETURN```: Returns all tables. <br>
-```SELECT "P.*" RETURN```: Returns only tables if name of starts with 'P'. <br>
+```SELECT () RETURN```: Returns all tables. <br>
+```SELECT (P.*) RETURN```: Returns only tables if name of starts with 'P'. <br>
+
+<br>
+
+- ``REMOVE`` <br>
+It performs the deletion. It can only be used with the ``SELECT`` keyword.<br>
+It is written alone at the end of the command.<br>
+<b>Examples</b><br>
+```SELECT () REMOVE``` <br>
+```@SECTORS SELECT () REMOVE```
 
 <br>
 
@@ -155,7 +155,7 @@ Specifies the target point of the command. If not specified, it is set to tables
 - Multitags <br>
 You can target multiple areas with Multitag. However, you can only make multiple tags with the ``SELECT`` keyword.<br>
 <b>Examples</b><br>
-```@TABLES @SECTORS @STACKS SELECT "" RETURN```
+```@TABLES @SECTORS @STACKS SELECT () RETURN```
 
 # 
 
@@ -278,18 +278,18 @@ RETURN
 ```
 ```java
 @SECTORS
-SELECT "A.*"
+SELECT (A.*)
 RETURN
 ```
 ```java
 @TABLES
 @STACKS
 @SECTORS
-SELECT ""
+SELECT ()
 REMOVE
 ```
 ```java
 @TABLES @STACKS @SECTORS
-SELECT "[A-Z]"
+SELECT ([A-Z])
 REMOVE
 ```
