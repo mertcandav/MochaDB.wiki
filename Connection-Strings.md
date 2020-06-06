@@ -61,7 +61,7 @@ Functions are simple and easy-to-use alternatives that you can use to make your 
 You can only use the this function in the "Path" attribute. Returns the location where the script file is accessed. The subcount parameter, on the other hand, is the number that indicates how many times to go to a higher directory. If you want to get the location directly accessed, you can write "0". If it is not specified at all, the function is not recognized and may affect "Path" attribute's content as it may cause an error.
 <br><b>Examples</b><br>
 ```>SOURCEDIR<0```: Function is returns ```C:\Users\user\Desktop``` <br>
-```Provider >SOURCEDIR<3\testdocs\testdb.mhdb``` -- Returns: ```C:\``` <br>
-```Provider >SOURCEDIR<0\testdocs\testdb.mhdb``` -- Returns: ```C:\Users\user\Desktop``` <br>
-```Provider >SOURCEDIR<1\testdocs\testdb.mhdb``` -- Returns: ```C:\Users\user``` <br>
-```Provider >SOURCEDIR<\testdocs\testdb.mhdb``` -- Output path: ```>SOURCEDIR<\testdocs\testdb.mhdb```
+```Path= >SOURCEDIR<3\testdocs\testdb.mhdb``` -- Returns: ```C:\``` <br>
+```Path= >SOURCEDIR<0\testdocs\testdb.mhdb``` -- Returns: ```C:\Users\user\Desktop``` <br>
+```Path= >SOURCEDIR<1\testdocs\testdb.mhdb``` -- Returns: ```C:\Users\user``` <br>
+```Path= >SOURCEDIR<\testdocs\testdb.mhdb``` -- Output path: ```>SOURCEDIR<\testdocs\testdb.mhdb```
