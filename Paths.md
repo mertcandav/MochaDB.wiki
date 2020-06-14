@@ -1,4 +1,4 @@
-Paths are separated by ``/`` in the MochaDB system. The MochaPath object automatically converts ``\`` characters to '/'.<br>
+Paths are separated by ``/`` in the MochaDB system. The MochaPath object automatically converts ``\`` characters to ``/``.<br>
 Paths are generally used in FileSystems and Elements. It is possible to take content as an element from the database directories using Path.
 
 #### Database Paths
