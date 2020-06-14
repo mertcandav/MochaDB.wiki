@@ -12,10 +12,10 @@ Paths are generally used in FileSystems and Elements. It is possible to take con
 
 How to get database password as element with using path?
 ```c#
-var password = Db.GetElement("Root\Password").ToString();
+var password = Db.GetElement("Root\\Password").ToString();
 ```
 
 How to get sector as element with using path?
 ```c#
-var sector_element = Db.GetElement("Sectors\MySector").Value;
+var sector_element = Db.GetElement("Sectors\\MySector").Value;
 ```
