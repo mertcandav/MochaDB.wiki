@@ -267,6 +267,12 @@ It is written as ``NOTCONTAINS(columnindex,value)``.<br>
 ### Operators
 > Column names or indexes, and columns can also be compared.
 
+<br>
+
+> The first pattern cannot contain the same operator, but the second pattern can contain.<br>
+  True: ``0 == "=="``<br>
+  False: ``"==" == "Hello"``
+
 #### Equal</b> ( ``==`` )<br>
 It controls equality. It is written between two values.<br>
 <b>Examples</b><br>
