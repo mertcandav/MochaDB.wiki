@@ -11,7 +11,7 @@
     </tr>
     <tr>
         <td>Unique</td>
-        <td>Represents unique text data.</td>
+        <td>Represents unique string data.</td>
         <td>System.String</td>
     </tr>
     <tr>
@@ -88,5 +88,10 @@
         <td>DateTime</td>
         <td>Represents an instant in time, typically expressed as a date and time of day.</td>
         <td>System.DateTime</td>
+    </tr>
+    <tr>
+        <td>Bit</td>
+        <td>Represents a binary digit (0 or 1) value.</td>
+        <td>MochaDB.Data.Types.Bit</td>
     </tr>
 </table>
