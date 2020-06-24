@@ -196,13 +196,25 @@ You can target multiple areas with Multitag. However, you can only make multiple
 
 # 
 
-### Functions
+### Functions of USE
+
+> These functions only work properly when used with GROUPBY, such as SQL.<br>
+  These functions can only be used with FROM.
+
+- ```COUNT()``` <br>
+Equal to ``COUNT()`` command of SQL. The style of writing is different. Gets the number of data grouped.<br>
+<b>Examples</b><br>
+```USE Name, COUNT() FROM Persons GROUPBY Name RETURN```
+
+# 
+
+### Functions of MUST
 
 > When writing functions, ``$`` should be put in front of them.
 
 - ```BETWEEN``` <br>
 Equal to ``BETWEEN`` command of SQL. The style of writing is different.<br>
-Returns a specified numerical range condition. The data of the column in which it is used must contain a numerical value.<br>It is written as ``BETWEEN(columnindex,range1,range2)``.<br>
+Returns a specified numerical range condition. The data of the column in which it is used must contain a numerical value.<br>It is written as ``$BETWEEN(columnindex,range1,range2)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $BETWEEN(1,18,35) END RETURN```
 
@@ -210,7 +222,7 @@ Returns a specified numerical range condition. The data of the column in which i
 
 - ```BIGGER``` <br>
 Returns a specified numerical bigger and equal condition. The data of the column in which it is used must contain a numerical value.<br>
-It is written as ``BIGGER(columnindex,value)``.<br>
+It is written as ``$BIGGER(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $BIGGER(1,18) END RETURN```
 
@@ -218,23 +230,31 @@ It is written as ``BIGGER(columnindex,value)``.<br>
 
 - ```LOWER``` <br>
 Returns a specified numerical lower and equal condition. The data of the column in which it is used must contain a numerical value.<br>
-It is written as ``LOWER(columnindex,value)``.<br>
+It is written as ``$LOWER(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $LOWER(1,17) END RETURN```
 
 <br>
 
 - ```EQUAL``` <br>
-Returns a specified numerical equal to condition. The data of the column in which it is used must contain a numerical value.<br>
-It is written as ``EQUAL(columnindex,value)``.<br>
+"Is it equal?" Returns the condition.<br>
+It is written as ``$EQUAL(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $EQUAL(1,18) END RETURN```
 
 <br>
 
+- ```NOTEQUAL``` <br>
+"Is it not equal?" Returns the condition.<br>
+It is written as ``$NOTEQUAL(columnindex,value)``.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST $NOTEQUAL(0,Mike) END RETURN```
+
+<br>
+
 - ```STARTW``` <br>
 "Does it start with ...?" Returns the condition.<br>
-It is written as ``STARTW(columnindex,value)``.<br>
+It is written as ``$STARTW(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $STARTW(0,M) END RETURN```
 
@@ -242,7 +262,7 @@ It is written as ``STARTW(columnindex,value)``.<br>
 
 - ```ENDW``` <br>
 "Does it end with ...?" Returns the condition.<br>
-It is written as ``ENDW(columnindex,value)``.<br>
+It is written as ``$ENDW(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $ENDW(0,lia) END RETURN```
 
@@ -250,7 +270,7 @@ It is written as ``ENDW(columnindex,value)``.<br>
 
 - ```CONTAINS``` <br>
 Does it include? Returns the condition.<br>
-It is written as ``CONTAINS(columnindex,value)``.<br>
+It is written as ``$CONTAINS(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $CONTAINS(0,il) END RETURN```
 
@@ -258,7 +278,7 @@ It is written as ``CONTAINS(columnindex,value)``.<br>
 
 - ```NOTCONTAINS``` <br>
 Doesn't it include? Returns the condition.<br>
-It is written as ``NOTCONTAINS(columnindex,value)``.<br>
+It is written as ``$NOTCONTAINS(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $NOTCONTAINS(0,a) END RETURN```
 
