@@ -202,9 +202,30 @@ You can target multiple areas with Multitag. However, you can only make multiple
   These functions can only be used with FROM.
 
 - ```COUNT()``` <br>
-Equal to ``COUNT()`` command of SQL. The style of writing is different. Gets the number of data grouped.<br>
+Equal to ``COUNT()`` command of SQL. Returns the number of data grouped.<br>
 <b>Examples</b><br>
 ```USE Name, COUNT() FROM Persons GROUPBY Name RETURN```
+
+<br>
+
+- ```MAX(column)``` <br>
+Equal to ``MAX()`` command of SQL. Returns the greatest value among grouped data.<br>
+<b>Examples</b><br>
+```USE Name, Salary, MAX(Salary) FROM Persons GROUPBY Name RETURN```
+
+<br>
+
+- ```MIN(column)``` <br>
+Equal to ``MIN()`` command of SQL. Returns the minimum value among grouped data.<br>
+<b>Examples</b><br>
+```USE Name, Salary, MIN(Salary) FROM Persons GROUPBY Name RETURN```
+
+<br>
+
+- ```AVG(column)``` <br>
+Equal to ``AVG()`` command of SQL. Returns the average value grouped data.<br>
+<b>Examples</b><br>
+```USE Name, Salary, AVG(Salary) FROM Persons GROUPBY Name RETURN```
 
 # 
 
