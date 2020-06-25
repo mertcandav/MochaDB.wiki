@@ -191,30 +191,6 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Remove all tables.</td>
     </tr>
     <tr>
-       <td><strong>FILESYSTEM_CLEARDISKS</strong></td>
-       <td width="100%">Remove all disks from file system.</td>
-    </tr>
-    <tr>
-       <td><strong>FILESYSTEM_REMOVEDISK</strong>:Root</td>
-       <td width="100%">Remove disk from file system.</td>
-    </tr>
-    <tr>
-       <td><strong>FILESYSTEM_REMOVEDIRECTORY</strong>:Path</td>
-       <td width="100%">Remove directory from file system.</td>
-    </tr>
-    <tr>
-       <td><strong>FILESYSTEM_REMOVEFILE</strong>:Path</td>
-       <td width="100%">Remove file from file system.</td>
-    </tr>
-    <tr>
-       <td><strong>FILESYSTEM_CREATEDISK</strong>:Root:Name</td>
-       <td width="100%">Create new empty disk in file system.</td>
-    </tr>
-    <tr>
-       <td><strong>FILESYSTEM_CREATEDIRECTORY</strong>:Path:Name</td>
-       <td width="100%">Create new empty directory in file system.</td>
-    </tr>
-    <tr>
        <td><strong>REMOVETABLEATTRIBUTE</strong>:TableName:AttributeName</td>
        <td width="100%">Remove attribute from table by name.</td>
     </tr>
@@ -414,17 +390,6 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td width="100%">Returns data type of column.</td>
     </tr>
     <tr>
-       <td><strong>FILESYSTEM_EXISTSDIRECTORY</strong>:Path</td>
-       <td width="100%">Returns true if directory exists in file system but return false if directory not exists.</td>
-    </tr>
-    <tr>
-       <td><strong>FILESYSTEM_EXISTSFILE</strong>:Path</td>
-       <td width="100%">Returns true if file exists in file system but return false if file not exists.</td>
-    </tr>
-    <tr>
-       <td><strong>FILESYSTEM_EXISTSDISK</strong>:Root</td>
-       <td width="100%">Returns true if disk exists in file system but return false if disk not exists.</td>
-    </tr>
        <td><strong>#REMOVETABLE</strong>:TableName</td>
        <td width="100%">Remove the table and returns result.</td>
     </tr>
@@ -449,17 +414,6 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td width="100%">Remove stack by name and returns result.</td>
     </tr>
     <tr>
-       <td><strong>#FILESYSTEM_REMOVEDISK</strong>:Root</td>
-       <td width="100%">Remove disk from file system and returns result.</td>
-    </tr>
-    <tr>
-       <td><strong>#FILESYSTEM_REMOVEDIRECTORY</strong>:Path</td>
-       <td width="100%">Remove directory from file system and returns result.</td>
-    </tr>
-    <tr>
-       <td><strong>#FILESYSTEM_REMOVEFILE</strong>:Path</td>
-       <td width="100%">Remove file from file system and returns result.</td>
-    </tr>
        <td><strong>#REMOVETABLEATTRIBUTE</strong>:TableName:AttributeName</td>
        <td width="100%">Remove attribute from table by name and returns result.</td>
     </tr>
