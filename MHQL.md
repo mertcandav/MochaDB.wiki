@@ -79,7 +79,7 @@ It is written alone at the end of the command.<br>
 <br>
 
 - ```USE``` <br>
-Allows you to get the areas to be used. To get the table itself completely, it is necessary to specify the name of the table by separating it with a period to get the column. Name conflicts are ignored. For this reason, you can print the same table twice and print it out as a single table, and combine the columns of the different tables in a single table. If the rows do not match, empty string data is assigned to the data of that column regardless of the data type.<br>
+Allows you to get the areas to be used. To get the table itself completely, it is necessary to specify the name of the table by separating it with a period to get the column. Name conflicts are ignored. For this reason, you can print the same table twice and print it out as a single table, and combine the columns of the different tables in a single table. If the rows do not match, empty string data is assigned to the data of that column regardless of the data type. USE queries are TABLE mode.<br>
 <b>Examples</b><br>
 ```USE Persons RETURN```: Returns all 'Persons' table content. <br>
 ```USE Persons.Name RETURN```: Returns only 'Name' column content from 'Persons' tables. <br>
@@ -176,6 +176,15 @@ It groups the data according to the specified index in the ``Datas`` column and 
 <b>Examples</b><br>
 ```USE Persons MUST 0(m.*|z.*) AND 3(Male|Female) END GROUPBY 0 RETURN``` <br>
 ```USE Persons.Name, Persons.Age GROUPBY 1 RETURN```
+
+<br>
+
+
+- ```SUBROW``` <br>
+When written alone, it takes the rows from the first line to the highest number given. When two values ​​are specified, it starts from the first value and takes the row as many as the second value. Returns 0 rows if greater than the starting number of rows.<br>
+<b>Examples</b><br>
+```USE Persons SUBROW 100 RETURN``` <br> - It starts from the first line and takes the first 100 lines.
+```USE Persons SUBROW 10, 5 RETURN``` - It starts at line 10 and takes the next 5 lines after line 10.
 
 # 
 
