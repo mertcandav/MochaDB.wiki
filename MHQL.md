@@ -183,7 +183,7 @@ It groups the data according to the specified index in the ``Datas`` column and 
 - ```SUBROW``` <br>
 When written alone, it takes the rows from the first line to the highest number given. When two values ​​are specified, it starts from the first value and takes the row as many as the second value. Returns 0 rows if greater than the starting number of rows.<br>
 <b>Examples</b><br>
-```USE Persons SUBROW 100 RETURN``` <br> - It starts from the first line and takes the first 100 lines.
+```USE Persons SUBROW 100 RETURN``` - It starts from the first line and takes the first 100 lines. <br>
 ```USE Persons SUBROW 10, 5 RETURN``` - It starts at line 10 and takes the next 5 lines after line 10.
 
 # 
