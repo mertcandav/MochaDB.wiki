@@ -180,6 +180,7 @@ It groups the data according to the specified index in the ``Datas`` column and 
 # 
 
 ### Special
+
 - ```@``` <br>
 Specifies the target point of the command. If not specified, it is set to tables by default.<br>
 <b>Examples</b><br>
@@ -193,6 +194,15 @@ Specifies the target point of the command. If not specified, it is set to tables
 You can target multiple areas with Multitag. However, you can only make multiple tags with the ``SELECT`` keyword.<br>
 <b>Examples</b><br>
 ```@TABLES @SECTORS @STACKS SELECT () RETURN```
+
+<br>
+
+- ```$``` <br>
+It is used in the functions of MUST conditions. It is also used to specify a temporary column only in TABLE mode. The marked columns are available throughout the query but are not found in the returned table as a result of the query.<br>
+<b>Examples</b><br>
+```USE Persons.Age MUST $BIGGER(0,18) END RETURN```<br>
+```USE Name, $Salary, AVG(Salary) FROM Persons GROUPBY Name RETURN``` - Result columns: ``Name``, ``AVG(Salary)`` <br>
+```USE Persons.Name, Persons.$Salary ORDERBY DESC 1 RETURN``` - Result columns: ``Persons.Name``
 
 # 
 
@@ -344,7 +354,7 @@ FROM Persons
 RETURN
 ```
 ```java
-USE Name,Gender,Age
+USE Name,$Gender,Age
 FROM Persons
 MUST
     $BIGGER(2,18) AND
