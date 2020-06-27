@@ -34,7 +34,7 @@ while(results.Read()) {
 <table border="1">
     <tr>
         <td><strong>ExecuteScalar()</strong></td>
-        <td width="100%">Retrieves only one of the returned data. It is the most logical choice if you have written a query that will return single data.</td>
+        <td width="100%">Retrieves only one of the returned result. It is the most logical choice if you have written a query that will return single result.</td>
     </tr>
     <tr>
         <td><strong>ExecuteScalarTable()</strong></td>
@@ -42,7 +42,7 @@ while(results.Read()) {
     </tr>
     <tr>
         <td><strong>ExecuteReader()</strong></td>
-        <td width="100%">Returns all incoming data with 'MochaReader'. It should be used in queries with the possibility of more than one data.</td>
+        <td width="100%">Returns all incoming result with 'MochaReader'. It should be used in queries with the possibility of more than one result.</td>
     </tr>
     <tr>
         <td><strong>ExecuteCommand()</strong></td>
