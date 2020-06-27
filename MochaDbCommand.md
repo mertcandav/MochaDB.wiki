@@ -38,7 +38,7 @@ while(results.Read()) {
     </tr>
     <tr>
         <td><strong>ExecuteScalarTable()</strong></td>
-        <td width="100%">Return scalar data as MochaTableResult.</td>
+        <td width="100%">Returns scalar result as MochaTableResult. Handy for queries that take a single table.</td>
     </tr>
     <tr>
         <td><strong>ExecuteReader()</strong></td>
