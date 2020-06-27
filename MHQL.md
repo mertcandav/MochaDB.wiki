@@ -138,10 +138,17 @@ Can only be used next to the keyword ``ORDERBY``. It means the descending order 
 
 - ```ORDERBY``` <br>
 Reports that there will be data sorting, like ``ORDERBY`` command of SQL.<br>
-Item index must be declared. (Index logic, 0 represents the first item.)<br>
-<b>Examples</b><br>
-```USE Persons ORDERBY DESC 0 RETURN```: Order with Descending(DESC) <br>
-```USE Persons.Name, Persons.Age ORDERBY 1 RETURN```: Default Ascending(ASC)
+First the column index or name is given, then the order type. If the order type is not given, ``ASC`` is set by default.<br>
+    ```
+    || Order Types ||
+    
+    ASC     Ascending
+    DESC    Descending
+    ```
+
+   <b>Examples</b> <br>
+   ``USE Names, Salary FROM Persons ORDERBY Names, Salary DESC RETURN`` <br>
+   ``USE Persons.Name, Persons.Age ORDERBY 1 ASC RETURN``
 
 <br>
 
@@ -172,10 +179,9 @@ It can only be used alongside ``MUST``. Indicates that there is another conditio
 
 - ```GROUPBY``` <br>
 Like ``GROUPBY`` command of SQL. The style of writing is different.<br>
-It groups the data according to the specified index in the ``Datas`` column and returns the number of that data in the ``Count`` column.<br>
+After writing column index or name is given.<br>
 <b>Examples</b><br>
-```USE Persons MUST 0(m.*|z.*) AND 3(Male|Female) END GROUPBY 0 RETURN``` <br>
-```USE Persons.Name, Persons.Age GROUPBY 1 RETURN```
+```USE Name, $Salary, AVG(Salary) AS Avarage Salary FROM Persons GROUPBY Name RETURN```
 
 <br>
 
