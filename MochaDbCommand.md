@@ -37,6 +37,10 @@ while(results.Read()) {
         <td width="100%">Retrieves only one of the returned data. It is the most logical choice if you have written a query that will return single data.</td>
     </tr>
     <tr>
+        <td><strong>ExecuteScalarTable()</strong></td>
+        <td width="100%">Return scalar data as MochaTableResult.</td>
+    </tr>
+    <tr>
         <td><strong>ExecuteReader()</strong></td>
         <td width="100%">Returns all incoming data with 'MochaReader'. It should be used in queries with the possibility of more than one data.</td>
     </tr>
