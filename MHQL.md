@@ -106,7 +106,7 @@ Equal to ``AS`` command of SQL.<br>
 <br>
 
 - ```SELECT``` <br>
-Unlike the ``USE`` keyword, it is used to get content carriers, not content. ``MUST``, ``ORDERBY`` and ``GROUPBY`` keywords cannot be used. It realizes the selection not with direct names but with Regex queries. Regex queries are written in parentheses.<br>
+Unlike the ``USE`` keyword, it is used to get content carriers, not content. It realizes the selection not with direct names but with Regex queries. Regex queries are written in parentheses.<br>
 <b>Examples</b><br>
 ```SELECT () RETURN```: Returns all tables. <br>
 ```SELECT (P.*) RETURN```: Returns only tables if name of starts with 'P'. <br>
@@ -122,33 +122,25 @@ It is written alone at the end of the command.<br>
 
 <br>
 
+- ```ORDERBY``` <br>
+Reports that there will be data sorting, like ``ORDERBY`` command of SQL.<br>
+First the column index or name is given, then the order type. If the order type is not given, ``ASC`` is set by default.<br>
+``USE Names, Salary FROM Persons ORDERBY Names, Salary DESC RETURN`` <br>
+``USE Persons.Name, Persons.Age ORDERBY 1 ASC RETURN``
+
+<br>
+
 - ```ASC``` <br>
 It can only be used next to the ``ORDERBY`` keyword. It means increasing order from small to large.<br>
 <b>Examples</b><br>
-```USE Persons ORDERBY ASC 1 RETURN```
+```USE Persons ORDERBY 1 ASC RETURN```
 
 <br>
 
 - ```DESC``` <br>
 Can only be used next to the keyword ``ORDERBY``. It means the descending order from large to small.<br>
 <b>Examples</b><br>
-```USE Persons ORDERBY DESC 1 RETURN```
-
-<br>
-
-- ```ORDERBY``` <br>
-Reports that there will be data sorting, like ``ORDERBY`` command of SQL.<br>
-First the column index or name is given, then the order type. If the order type is not given, ``ASC`` is set by default.<br>
-    ```
-    || Order Types ||
-    
-    ASC     Ascending
-    DESC    Descending
-    ```
-
-   <b>Examples</b> <br>
-   ``USE Names, Salary FROM Persons ORDERBY Names, Salary DESC RETURN`` <br>
-   ``USE Persons.Name, Persons.Age ORDERBY 1 ASC RETURN``
+```USE Persons ORDERBY 1 DESC RETURN```
 
 <br>
 
@@ -156,7 +148,7 @@ First the column index or name is given, then the order type. If the order type 
 Like ``WHERE`` command of SQL. The style of writing is different.
 <br>The column is specified and a regex query is written in parentheses.<br>
 <b>Examples</b><br>
-```USE Persons MUST 0(Mike) END RETURN``` <br>
+```USE Persons MUST 0 == "Mike" END RETURN``` <br>
 ```USE Persons.Name, Persons.Age MUST 1(18|19|20) END ORDERBY 1 RETURN```
 
 <br>
@@ -164,8 +156,8 @@ Like ``WHERE`` command of SQL. The style of writing is different.
 - ```END``` <br>
 It can only be used alongside ``MUST``. Reports that MUST is over, it is written at the end of all conditions.<br>
 <b>Examples</b><br>
-```USE Persons MUST 0(Mike) AND 3(Male|Female) END RETURN``` <br>
-```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(18|19|20) END ORDERBY 1 RETURN```
+```USE Persons MUST 0(^Mike$) AND 3(^(Male|Female)$) END RETURN``` <br>
+```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(^(18|19|20)$) END ORDERBY 1 DESC RETURN```
 
 <br>
 
@@ -173,7 +165,7 @@ It can only be used alongside ``MUST``. Reports that MUST is over, it is written
 It can only be used alongside ``MUST``. Indicates that there is another condition.<br>
 <b>Examples</b><br>
 ```USE Persons MUST 0(Mike) AND 3(Male|Female) END RETURN``` <br>
-```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(18|19|20) END ORDERBY 1 RETURN```
+```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(^(18|19|20)$) END ORDERBY 1 RETURN```
 
 <br>
 
@@ -217,7 +209,7 @@ It is used in the functions of MUST conditions. It is also used to specify a tem
 <b>Examples</b><br>
 ```USE Persons.Age MUST $BIGGER(0,18) END RETURN```<br>
 ```USE Name, $Salary, AVG(Salary) FROM Persons GROUPBY Name RETURN``` - Result columns: ``Name``, ``AVG(Salary)`` <br>
-```USE Persons.Name, Persons.$Salary ORDERBY DESC 1 RETURN``` - Result columns: ``Persons.Name``
+```USE Persons.Name, Persons.$Salary ORDERBY 1 DESC RETURN``` - Result columns: ``Persons.Name``
 
 # 
 
@@ -372,8 +364,8 @@ RETURN
 USE Name,$Gender,Age
 FROM Persons
 MUST
-    $BIGGER(2,18) AND
-    Gender(Female)
+    $BIGGER(2, 18) AND
+    Gender == "Female"
 END
 RETURN
 ```
