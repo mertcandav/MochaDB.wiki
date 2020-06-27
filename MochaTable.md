@@ -12,9 +12,9 @@ MochaTable PersonelTable = new MochaTable("Personels");
 
 Adds the "ID", "Name" and "Age" columns.
 ```C#
-PersonelTable.AddColumn("ID",MochaDataType.AutoInt);
-PersonelTable.AddColumn("Name",MochaDataType.String);
-PersonelTable.AddColumn("Age",MochaDataType.Int32);
+PersonelTable.Columns.Add("ID",MochaDataType.AutoInt);
+PersonelTable.Columns.Add("Name",MochaDataType.String);
+PersonelTable.Columns.Add("Age",MochaDataType.Int32);
 ```
 
 <br>
