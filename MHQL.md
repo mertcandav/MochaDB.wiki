@@ -298,11 +298,27 @@ It is written as ``$STARTW(columnindex,value)``.<br>
 
 <br>
 
+- ```NOTSTARTW``` <br>
+"Does it not start with ...?" Returns the condition.<br>
+It is written as ``$NOTSTARTW(columnindex,value)``.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST $NOTSTARTW(0,M) END RETURN```
+
+<br>
+
 - ```ENDW``` <br>
 "Does it end with ...?" Returns the condition.<br>
 It is written as ``$ENDW(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $ENDW(0,lia) END RETURN```
+
+<br>
+
+- ```NOTENDW``` <br>
+"Does it not end with ...?" Returns the condition.<br>
+It is written as ``$NOTENDW(columnindex,value)``.<br>
+<b>Examples</b><br>
+```USE Persons.Name,Persons.Age MUST $NOTENDW(0,lia) END RETURN```
 
 <br>
 
