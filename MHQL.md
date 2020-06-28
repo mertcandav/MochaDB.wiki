@@ -148,24 +148,16 @@ Can only be used next to the keyword ``ORDERBY``. It means the descending order 
 Like ``WHERE`` command of SQL. The style of writing is different.
 <br>The column is specified and a regex query is written in parentheses.<br>
 <b>Examples</b><br>
-```USE Persons MUST 0 == "Mike" END RETURN``` <br>
-```USE Persons.Name, Persons.Age MUST 1(18|19|20) END ORDERBY 1 RETURN```
-
-<br>
-
-- ```END``` <br>
-It can only be used alongside ``MUST``. Reports that MUST is over, it is written at the end of all conditions.<br>
-<b>Examples</b><br>
-```USE Persons MUST 0(^Mike$) AND 3(^(Male|Female)$) END RETURN``` <br>
-```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(^(18|19|20)$) END ORDERBY 1 DESC RETURN```
+```USE Persons MUST 0 == "Mike" RETURN``` <br>
+```USE Persons.Name, Persons.Age MUST 1(18|19|20) ORDERBY 1 RETURN```
 
 <br>
 
 - ```AND``` <br>
 It can only be used alongside ``MUST``. Indicates that there is another condition.<br>
 <b>Examples</b><br>
-```USE Persons MUST 0(Mike) AND 3(Male|Female) END RETURN``` <br>
-```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(^(18|19|20)$) END ORDERBY 1 RETURN```
+```USE Persons MUST 0(Mike) AND 3(Male|Female) RETURN``` <br>
+```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(^(18|19|20)$) ORDERBY 1 RETURN```
 
 <br>
 
@@ -207,7 +199,7 @@ You can target multiple areas with Multitag. However, you can only make multiple
 - ```$``` <br>
 It is used in the functions of MUST conditions. It is also used to specify a temporary column only in TABLE mode. The marked columns are available throughout the query but are not found in the returned table as a result of the query.<br>
 <b>Examples</b><br>
-```USE Persons.Age MUST $BIGGER(0,18) END RETURN```<br>
+```USE Persons.Age MUST $BIGGER(0,18) RETURN```<br>
 ```USE Name, $Salary, AVG(Salary) FROM Persons GROUPBY Name RETURN``` - Result columns: ``Name``, ``AVG(Salary)`` <br>
 ```USE Persons.Name, Persons.$Salary ORDERBY 1 DESC RETURN``` - Result columns: ``Persons.Name``
 
@@ -254,7 +246,7 @@ Equal to ``AVG()`` command of SQL. Returns the average value grouped data.<br>
 Equal to ``BETWEEN`` command of SQL. The style of writing is different.<br>
 Returns a specified numerical range condition. The data of the column in which it is used must contain a numerical value.<br>It is written as ``$BETWEEN(columnindex,range1,range2)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $BETWEEN(1,18,35) END RETURN```
+```USE Persons.Name,Persons.Age MUST $BETWEEN(1,18,35) RETURN```
 
 <br>
 
@@ -262,7 +254,7 @@ Returns a specified numerical range condition. The data of the column in which i
 Returns a specified numerical bigger and equal condition. The data of the column in which it is used must contain a numerical value.<br>
 It is written as ``$BIGGER(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $BIGGER(1,18) END RETURN```
+```USE Persons.Name,Persons.Age MUST $BIGGER(1,18) RETURN```
 
 <br>
 
@@ -270,7 +262,7 @@ It is written as ``$BIGGER(columnindex,value)``.<br>
 Returns a specified numerical lower and equal condition. The data of the column in which it is used must contain a numerical value.<br>
 It is written as ``$LOWER(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $LOWER(1,17) END RETURN```
+```USE Persons.Name,Persons.Age MUST $LOWER(1,17) RETURN```
 
 <br>
 
@@ -278,7 +270,7 @@ It is written as ``$LOWER(columnindex,value)``.<br>
 "Is it equal?" Returns the condition.<br>
 It is written as ``$EQUAL(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $EQUAL(1,18) END RETURN```
+```USE Persons.Name,Persons.Age MUST $EQUAL(1,18) RETURN```
 
 <br>
 
@@ -286,7 +278,7 @@ It is written as ``$EQUAL(columnindex,value)``.<br>
 "Is it not equal?" Returns the condition.<br>
 It is written as ``$NOTEQUAL(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $NOTEQUAL(0,Mike) END RETURN```
+```USE Persons.Name,Persons.Age MUST $NOTEQUAL(0,Mike) RETURN```
 
 <br>
 
@@ -294,7 +286,7 @@ It is written as ``$NOTEQUAL(columnindex,value)``.<br>
 "Does it start with ...?" Returns the condition.<br>
 It is written as ``$STARTW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $STARTW(0,M) END RETURN```
+```USE Persons.Name,Persons.Age MUST $STARTW(0,M) RETURN```
 
 <br>
 
@@ -302,7 +294,7 @@ It is written as ``$STARTW(columnindex,value)``.<br>
 "Does it not start with ...?" Returns the condition.<br>
 It is written as ``$NOTSTARTW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $NOTSTARTW(0,M) END RETURN```
+```USE Persons.Name,Persons.Age MUST $NOTSTARTW(0,M) RETURN```
 
 <br>
 
@@ -310,7 +302,7 @@ It is written as ``$NOTSTARTW(columnindex,value)``.<br>
 "Does it end with ...?" Returns the condition.<br>
 It is written as ``$ENDW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $ENDW(0,lia) END RETURN```
+```USE Persons.Name,Persons.Age MUST $ENDW(0,lia) RETURN```
 
 <br>
 
@@ -318,7 +310,7 @@ It is written as ``$ENDW(columnindex,value)``.<br>
 "Does it not end with ...?" Returns the condition.<br>
 It is written as ``$NOTENDW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $NOTENDW(0,lia) END RETURN```
+```USE Persons.Name,Persons.Age MUST $NOTENDW(0,lia) RETURN```
 
 <br>
 
@@ -326,7 +318,7 @@ It is written as ``$NOTENDW(columnindex,value)``.<br>
 Does it include? Returns the condition.<br>
 It is written as ``$CONTAINS(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $CONTAINS(0,il) END RETURN```
+```USE Persons.Name,Persons.Age MUST $CONTAINS(0,il) RETURN```
 
 <br>
 
@@ -334,7 +326,7 @@ It is written as ``$CONTAINS(columnindex,value)``.<br>
 Doesn't it include? Returns the condition.<br>
 It is written as ``$NOTCONTAINS(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $NOTCONTAINS(0,a) END RETURN```
+```USE Persons.Name,Persons.Age MUST $NOTCONTAINS(0,a) RETURN```
 
 # 
 
@@ -350,18 +342,18 @@ It is written as ``$NOTCONTAINS(columnindex,value)``.<br>
 #### Equal</b> ( ``==`` )<br>
 It controls equality. It is written between two values.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST 1 == "18" END RETURN```<br>
-```USE ID, Name FROM Persons MUST ID == '1' END RETURN```<br>
-```USE ID, Name FROM Persons MUST ID == Name END RETURN```<br>
+```USE Persons.Name,Persons.Age MUST 1 == "18" RETURN```<br>
+```USE ID, Name FROM Persons MUST ID == '1' RETURN```<br>
+```USE ID, Name FROM Persons MUST ID == Name RETURN```<br>
 
 <br>
 
 #### NotEqual</b> ( ``!=`` )<br>
 Checks for inequality. It is written between two values.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST 1 != "18" END RETURN```<br>
-```USE ID, Name FROM Persons MUST ID != '1' END RETURN```<br>
-```USE ID, Name FROM Persons MUST ID != Name END RETURN```<br>
+```USE Persons.Name,Persons.Age MUST 1 != "18" RETURN```<br>
+```USE ID, Name FROM Persons MUST ID != '1' RETURN```<br>
+```USE ID, Name FROM Persons MUST ID != Name RETURN```<br>
 
 # 
 
@@ -382,13 +374,12 @@ FROM Persons
 MUST
     $BIGGER(2, 18) AND
     Gender == "Female"
-END
 RETURN
 ```
 ```java
 @TABLES
 USE * FROM Persons
-MUST $BETWEEN(3,18,45) AND 0(*.ale) END
+MUST $BETWEEN(3,18,45) AND 0(*.ale)
 RETURN
 ```
 ```java
@@ -410,7 +401,7 @@ RETURN
 ```java
 @SECTORS
 USE *
-MUST 0(NumberKey.*) END
+MUST 0(NumberKey.*)
 ORDERBY 0
 RETURN
 ```
