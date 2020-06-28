@@ -6,28 +6,28 @@ MHQL is generally much faster than SQL. Although it is a language in itself, it 
 Objects are located in the ```MochaDB.Mhql``` namespace. They are run in the code with the ``MochaDbCommand`` object.
 
 #### Code Examples
+
 ```C#
 var command = new MochaDbCommand("USE Persons RETURN",db);
 var table = command.ExecuteScalar() as MochaTableResult;
 ```
 For detail: <a href="https://github.com/mertcandav/MochaDB/wiki/MochaDbCommand">MochaDbCommand</a>
-> With the ``Querying`` namespace, you can add MochaDbCommand functions directly to MochaDatabase.
+> With the ``Querying`` namespace, you can add ``MochaDbCommand`` functions directly to ``MochaDatabase``.
 
 # 
 
 ### Comments
+
 To indicate a comment, comments must be written between the characters ``/*`` and ``*/``. Written between ``/*`` and ``*/``  can be used with multiple lines. ``//`` should be used for single line comments. It is valid from the place where ``//`` is used until the end of the line. Comments are assumed not to exist in the command.<br>
 #### Examples
 ```java
 USE * /* Select all columns from table. */
 FROM Persons /*From Persons table.*/
-RETURN
 ```
 ```java
 // Author: Mertcan Davulcu
 USE *
 FROM Persons
-RETURN
 ```
 
 # 
@@ -68,30 +68,21 @@ Result: ``My name is "Mertcan Davulcu"``
 # 
 
 ### Keywords
-- ``RETURN`` <br>
-Indicates that the code is returning data. If it is not written, you will not be able to pull data.<br>
-It is written alone at the end of the command.<br>
-<b>Examples</b><br>
-```USE Persons RETURN``` <br>
-```USE Persons.Name RETURN``` <br>
-```USE Persons.ID, Persons.Name RETURN```
-
-<br>
 
 - ```USE``` <br>
 Allows you to get the areas to be used. To get the table itself completely, it is necessary to specify the name of the table by separating it with a period to get the column. Name conflicts are ignored. For this reason, you can print the same table twice and print it out as a single table, and combine the columns of the different tables in a single table. If the rows do not match, empty string data is assigned to the data of that column regardless of the data type. USE queries are TABLE mode.<br>
 <b>Examples</b><br>
-```USE Persons RETURN```: Returns all 'Persons' table content. <br>
-```USE Persons.Name RETURN```: Returns only 'Name' column content from 'Persons' tables. <br>
-```USE Persons.ID, Persons.Name RETURN```: Returns 'ID' and 'Name' columns content from 'Persons' tables. <br>
-```USE Persons, Persons RETURN```: Returns the 'Persons' table by integrating it twice in the same table.
+```USE Persons```: Returns all 'Persons' table content. <br>
+```USE Persons.Name```: Returns only 'Name' column content from 'Persons' tables. <br>
+```USE Persons.ID, Persons.Name```: Returns 'ID' and 'Name' columns content from 'Persons' tables. <br>
+```USE Persons, Persons```: Returns the 'Persons' table by integrating it twice in the same table.
 
 <br>
 
 - ```AS``` <br>
 Equal to ``AS`` command of SQL.<br>
 <b>Examples</b><br>
-```USE Name AS Name of persons, Age AS Age of persons FROM Persons RETURN```
+```USE Name AS Name of persons, Age AS Age of persons FROM Persons```
 
 <br>
 
@@ -100,16 +91,16 @@ Equal to ``AS`` command of SQL.<br>
 
     Equal to ``FROM`` command of SQL. Tables cannot be combined when used!<br>
     <b>Examples</b><br>
-    ```USE * FROM Persons RETURN``` <br>
-    ```USE Name,Age FROM Persons RETURN```
+    ```USE * FROM Persons``` <br>
+    ```USE Name,Age FROM Persons```
 
 <br>
 
 - ```SELECT``` <br>
 Unlike the ``USE`` keyword, it is used to get content carriers, not content. It realizes the selection not with direct names but with Regex queries. Regex queries are written in parentheses.<br>
 <b>Examples</b><br>
-```SELECT () RETURN```: Returns all tables. <br>
-```SELECT (P.*) RETURN```: Returns only tables if name of starts with 'P'. <br>
+```SELECT ()```: Returns all tables. <br>
+```SELECT (P.*)```: Returns only tables if name of starts with 'P'. <br>
 
 <br>
 
@@ -125,22 +116,22 @@ It is written alone at the end of the command.<br>
 - ```ORDERBY``` <br>
 Reports that there will be data sorting, like ``ORDERBY`` command of SQL.<br>
 First the column index or name is given, then the order type. If the order type is not given, ``ASC`` is set by default.<br>
-``USE Names, Salary FROM Persons ORDERBY Names, Salary DESC RETURN`` <br>
-``USE Persons.Name, Persons.Age ORDERBY 1 ASC RETURN``
+``USE Names, Salary FROM Persons ORDERBY Names, Salary DESC`` <br>
+``USE Persons.Name, Persons.Age ORDERBY 1 ASC``
 
 <br>
 
 - ```ASC``` <br>
 It can only be used next to the ``ORDERBY`` keyword. It means increasing order from small to large.<br>
 <b>Examples</b><br>
-```USE Persons ORDERBY 1 ASC RETURN```
+```USE Persons ORDERBY 1 ASC```
 
 <br>
 
 - ```DESC``` <br>
 Can only be used next to the keyword ``ORDERBY``. It means the descending order from large to small.<br>
 <b>Examples</b><br>
-```USE Persons ORDERBY 1 DESC RETURN```
+```USE Persons ORDERBY 1 DESC```
 
 <br>
 
@@ -148,16 +139,16 @@ Can only be used next to the keyword ``ORDERBY``. It means the descending order 
 Like ``WHERE`` command of SQL. The style of writing is different.
 <br>The column is specified and a regex query is written in parentheses.<br>
 <b>Examples</b><br>
-```USE Persons MUST 0 == "Mike" RETURN``` <br>
-```USE Persons.Name, Persons.Age MUST 1(18|19|20) ORDERBY 1 RETURN```
+```USE Persons MUST 0 == "Mike"``` <br>
+```USE Persons.Name, Persons.Age MUST 1(18|19|20) ORDERBY 1```
 
 <br>
 
 - ```AND``` <br>
 It can only be used alongside ``MUST``. Indicates that there is another condition.<br>
 <b>Examples</b><br>
-```USE Persons MUST 0(Mike) AND 3(Male|Female) RETURN``` <br>
-```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(^(18|19|20)$) ORDERBY 1 RETURN```
+```USE Persons MUST 0(Mike) AND 3(Male|Female)``` <br>
+```USE Persons.Name, Persons.Age MUST 0(M.*) AND 1(^(18|19|20)$) ORDERBY 1```
 
 <br>
 
@@ -165,7 +156,7 @@ It can only be used alongside ``MUST``. Indicates that there is another conditio
 Like ``GROUPBY`` command of SQL. The style of writing is different.<br>
 After writing column index or name is given.<br>
 <b>Examples</b><br>
-```USE Name, $Salary, AVG(Salary) AS Avarage Salary FROM Persons GROUPBY Name RETURN```
+```USE Name, $Salary, AVG(Salary) AS Avarage Salary FROM Persons GROUPBY Name```
 
 <br>
 
@@ -173,8 +164,8 @@ After writing column index or name is given.<br>
 - ```SUBROW``` <br>
 When written alone, it takes the rows from the first line to the highest number given. When two values ​​are specified, it starts from the first value and takes the row as many as the second value. Returns 0 rows if greater than the starting number of rows.<br>
 <b>Examples</b><br>
-```USE Persons SUBROW 100 RETURN``` - It starts from the first line and takes the first 100 lines. <br>
-```USE Persons SUBROW 10, 5 RETURN``` - It starts at line 10 and takes the next 5 lines after line 10.
+```USE Persons SUBROW 100``` - It starts from the first line and takes the first 100 lines. <br>
+```USE Persons SUBROW 10, 5``` - It starts at line 10 and takes the next 5 lines after line 10.
 
 # 
 
@@ -183,25 +174,25 @@ When written alone, it takes the rows from the first line to the highest number 
 - ```@``` <br>
 Specifies the target point of the command. If not specified, it is set to tables by default.<br>
 <b>Examples</b><br>
-```@TABLES USE * RETURN``` <br>
-```@SECTORS USE * RETURN``` <br>
-```@SECTORS USE Admin,Moderator RETURN```
+```@TABLES USE *``` <br>
+```@SECTORS USE *``` <br>
+```@SECTORS USE Admin,Moderator```
 
 <br>
 
 - Multitags <br>
 You can target multiple areas with Multitag. However, you can only make multiple tags with the ``SELECT`` keyword.<br>
 <b>Examples</b><br>
-```@TABLES @SECTORS @STACKS SELECT () RETURN```
+```@TABLES @SECTORS @STACKS SELECT ()```
 
 <br>
 
 - ```$``` <br>
 It is used in the functions of MUST conditions. It is also used to specify a temporary column only in TABLE mode. The marked columns are available throughout the query but are not found in the returned table as a result of the query.<br>
 <b>Examples</b><br>
-```USE Persons.Age MUST $BIGGER(0,18) RETURN```<br>
-```USE Name, $Salary, AVG(Salary) FROM Persons GROUPBY Name RETURN``` - Result columns: ``Name``, ``AVG(Salary)`` <br>
-```USE Persons.Name, Persons.$Salary ORDERBY 1 DESC RETURN``` - Result columns: ``Persons.Name``
+```USE Persons.Age MUST $BIGGER(0,18)```<br>
+```USE Name, $Salary, AVG(Salary) FROM Persons GROUPBY Name``` - Result columns: ``Name``, ``AVG(Salary)`` <br>
+```USE Persons.Name, Persons.$Salary ORDERBY 1 DESC``` - Result columns: ``Persons.Name``
 
 # 
 
@@ -213,28 +204,28 @@ It is used in the functions of MUST conditions. It is also used to specify a tem
 - ```COUNT()``` <br>
 Equal to ``COUNT()`` command of SQL. Returns the number of data grouped.<br>
 <b>Examples</b><br>
-```USE Name, COUNT() FROM Persons GROUPBY Name RETURN```
+```USE Name, COUNT() FROM Persons GROUPBY Name```
 
 <br>
 
 - ```MAX(column)``` <br>
 Equal to ``MAX()`` command of SQL. Returns the greatest value among grouped data.<br>
 <b>Examples</b><br>
-```USE Name, Salary, MAX(Salary) FROM Persons GROUPBY Name RETURN```
+```USE Name, Salary, MAX(Salary) FROM Persons GROUPBY Name```
 
 <br>
 
 - ```MIN(column)``` <br>
 Equal to ``MIN()`` command of SQL. Returns the minimum value among grouped data.<br>
 <b>Examples</b><br>
-```USE Name, Salary, MIN(Salary) FROM Persons GROUPBY Name RETURN```
+```USE Name, Salary, MIN(Salary) FROM Persons GROUPBY Name```
 
 <br>
 
 - ```AVG(column)``` <br>
 Equal to ``AVG()`` command of SQL. Returns the average value grouped data.<br>
 <b>Examples</b><br>
-```USE Name, Salary, AVG(Salary) FROM Persons GROUPBY Name RETURN```
+```USE Name, Salary, AVG(Salary) FROM Persons GROUPBY Name```
 
 # 
 
@@ -246,7 +237,7 @@ Equal to ``AVG()`` command of SQL. Returns the average value grouped data.<br>
 Equal to ``BETWEEN`` command of SQL. The style of writing is different.<br>
 Returns a specified numerical range condition. The data of the column in which it is used must contain a numerical value.<br>It is written as ``$BETWEEN(columnindex,range1,range2)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $BETWEEN(1,18,35) RETURN```
+```USE Persons.Name,Persons.Age MUST $BETWEEN(1,18,35)```
 
 <br>
 
@@ -254,7 +245,7 @@ Returns a specified numerical range condition. The data of the column in which i
 Returns a specified numerical bigger and equal condition. The data of the column in which it is used must contain a numerical value.<br>
 It is written as ``$BIGGER(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $BIGGER(1,18) RETURN```
+```USE Persons.Name,Persons.Age MUST $BIGGER(1,18)```
 
 <br>
 
@@ -262,7 +253,7 @@ It is written as ``$BIGGER(columnindex,value)``.<br>
 Returns a specified numerical lower and equal condition. The data of the column in which it is used must contain a numerical value.<br>
 It is written as ``$LOWER(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $LOWER(1,17) RETURN```
+```USE Persons.Name,Persons.Age MUST $LOWER(1,17)```
 
 <br>
 
@@ -270,7 +261,7 @@ It is written as ``$LOWER(columnindex,value)``.<br>
 "Is it equal?" Returns the condition.<br>
 It is written as ``$EQUAL(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $EQUAL(1,18) RETURN```
+```USE Persons.Name,Persons.Age MUST $EQUAL(1,18)```
 
 <br>
 
@@ -278,7 +269,7 @@ It is written as ``$EQUAL(columnindex,value)``.<br>
 "Is it not equal?" Returns the condition.<br>
 It is written as ``$NOTEQUAL(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $NOTEQUAL(0,Mike) RETURN```
+```USE Persons.Name,Persons.Age MUST $NOTEQUAL(0,Mike)```
 
 <br>
 
@@ -286,7 +277,7 @@ It is written as ``$NOTEQUAL(columnindex,value)``.<br>
 "Does it start with ...?" Returns the condition.<br>
 It is written as ``$STARTW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $STARTW(0,M) RETURN```
+```USE Persons.Name,Persons.Age MUST $STARTW(0,M)```
 
 <br>
 
@@ -294,7 +285,7 @@ It is written as ``$STARTW(columnindex,value)``.<br>
 "Does it not start with ...?" Returns the condition.<br>
 It is written as ``$NOTSTARTW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $NOTSTARTW(0,M) RETURN```
+```USE Persons.Name,Persons.Age MUST $NOTSTARTW(0,M)```
 
 <br>
 
@@ -302,7 +293,7 @@ It is written as ``$NOTSTARTW(columnindex,value)``.<br>
 "Does it end with ...?" Returns the condition.<br>
 It is written as ``$ENDW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $ENDW(0,lia) RETURN```
+```USE Persons.Name,Persons.Age MUST $ENDW(0,lia)```
 
 <br>
 
@@ -310,7 +301,7 @@ It is written as ``$ENDW(columnindex,value)``.<br>
 "Does it not end with ...?" Returns the condition.<br>
 It is written as ``$NOTENDW(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $NOTENDW(0,lia) RETURN```
+```USE Persons.Name,Persons.Age MUST $NOTENDW(0,lia)```
 
 <br>
 
@@ -318,7 +309,7 @@ It is written as ``$NOTENDW(columnindex,value)``.<br>
 Does it include? Returns the condition.<br>
 It is written as ``$CONTAINS(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $CONTAINS(0,il) RETURN```
+```USE Persons.Name,Persons.Age MUST $CONTAINS(0,il)```
 
 <br>
 
@@ -326,7 +317,7 @@ It is written as ``$CONTAINS(columnindex,value)``.<br>
 Doesn't it include? Returns the condition.<br>
 It is written as ``$NOTCONTAINS(columnindex,value)``.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST $NOTCONTAINS(0,a) RETURN```
+```USE Persons.Name,Persons.Age MUST $NOTCONTAINS(0,a)```
 
 # 
 
@@ -342,18 +333,18 @@ It is written as ``$NOTCONTAINS(columnindex,value)``.<br>
 #### Equal</b> ( ``==`` )<br>
 It controls equality. It is written between two values.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST 1 == "18" RETURN```<br>
-```USE ID, Name FROM Persons MUST ID == '1' RETURN```<br>
-```USE ID, Name FROM Persons MUST ID == Name RETURN```<br>
+```USE Persons.Name,Persons.Age MUST 1 == "18"```<br>
+```USE ID, Name FROM Persons MUST ID == '1'```<br>
+```USE ID, Name FROM Persons MUST ID == Name```<br>
 
 <br>
 
 #### NotEqual</b> ( ``!=`` )<br>
 Checks for inequality. It is written between two values.<br>
 <b>Examples</b><br>
-```USE Persons.Name,Persons.Age MUST 1 != "18" RETURN```<br>
-```USE ID, Name FROM Persons MUST ID != '1' RETURN```<br>
-```USE ID, Name FROM Persons MUST ID != Name RETURN```<br>
+```USE Persons.Name,Persons.Age MUST 1 != "18"```<br>
+```USE ID, Name FROM Persons MUST ID != '1'```<br>
+```USE ID, Name FROM Persons MUST ID != Name```<br>
 
 # 
 
@@ -361,12 +352,10 @@ Checks for inequality. It is written between two values.<br>
 ```java
 USE *
 FROM Persons
-RETURN
 ```
 ```java
 USE Name,Gender,Age
 FROM Persons
-RETURN
 ```
 ```java
 USE Name,$Gender,Age
@@ -374,41 +363,34 @@ FROM Persons
 MUST
     $BIGGER(2, 18) AND
     Gender == "Female"
-RETURN
 ```
 ```java
 @TABLES
 USE * FROM Persons
 MUST $BETWEEN(3,18,45) AND 0(*.ale)
-RETURN
 ```
 ```java
 USE Persons, Persons, Persons
 ORDERBY 0
-RETURN
 ```
 ```java
 USE Salary
 FROM Persons
 GROUPBY 0
-RETURN
 ```
 ```java
 @SECTORS
 USE *
-RETURN
 ```
 ```java
 @SECTORS
 USE *
 MUST 0(NumberKey.*)
 ORDERBY 0
-RETURN
 ```
 ```java
 @SECTORS
 SELECT (A.*)
-RETURN
 ```
 ```java
 @TABLES
