@@ -5,14 +5,14 @@ The database must be set as the base and the MochaDatabase must be connected to 
 Creates a new MochaQuery and creates a MochaDatabase and adds a reference.
 ```C#
 MochaDatabase db = new MochaDatabase("path=.\\mydb.mhdb");
-MochaDbCommand query = new MochaDbCommand("USE * RETURN",db);
+MochaDbCommand query = new MochaDbCommand("USE *",db);
 ```
 
 <br>
 
 It processes the query in the database and pulls single data with ``ExecuteScalar``. ``ExecuteScalar`` is the most logical choice because the keyword ``USE`` always returns a table. Since the rotator always returns ``object`` type, we need to specify what type it is. The table returned from ``USE`` MHQL queries is always MochaTableResult.
 ```C#
-MochaDbCommand command = new MochaDbCommand("USE * RETURN",db);
+MochaDbCommand command = new MochaDbCommand("USE *",db);
 MochaTableResult table = command.ExecuteScalar() as MochaTableResult;
 ```
 
@@ -20,7 +20,7 @@ MochaTableResult table = command.ExecuteScalar() as MochaTableResult;
 
 It attracts all objects and gets them with ``ExecuteReader``. It then returns the ``while`` loop as if the data was read and takes its value as ``IMochaDatabaseItem`` and returns its name as a message.
 ```C#
-MochaDbCommand command = new MochaDbCommand("SELECT "" RETURN",db);
+MochaDbCommand command = new MochaDbCommand("SELECT ()",db);
 MochaReader<object> results = command.ExecuteReader();
 while(results.Read()) {
     IMochaDatabaseItem item = (IMochaDatabaseItem)results.Value;
