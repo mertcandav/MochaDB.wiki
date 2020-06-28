@@ -306,7 +306,7 @@ It is written as ``$NOTENDW(columnindex,value)``.<br>
 <br>
 
 - ```CONTAINS``` <br>
-Does it include? Returns the condition.<br>
+"Does it include?" Returns the condition.<br>
 It is written as ``$CONTAINS(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $CONTAINS(0,il)```
@@ -314,7 +314,7 @@ It is written as ``$CONTAINS(columnindex,value)``.<br>
 <br>
 
 - ```NOTCONTAINS``` <br>
-Doesn't it include? Returns the condition.<br>
+"Doesn't it include?" Returns the condition.<br>
 It is written as ``$NOTCONTAINS(columnindex,value)``.<br>
 <b>Examples</b><br>
 ```USE Persons.Name,Persons.Age MUST $NOTCONTAINS(0,a)```
