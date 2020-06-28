@@ -8,7 +8,7 @@ Objects are located in the ```MochaDB.Mhql``` namespace. They are run in the cod
 #### Code Examples
 
 ```C#
-var command = new MochaDbCommand("USE Persons RETURN",db);
+var command = new MochaDbCommand("USE Persons",db);
 var table = command.ExecuteScalar() as MochaTableResult;
 ```
 For detail: <a href="https://github.com/mertcandav/MochaDB/wiki/MochaDbCommand">MochaDbCommand</a>
