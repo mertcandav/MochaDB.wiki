@@ -44,8 +44,4 @@ while(results.Read()) {
         <td><strong>ExecuteReader()</strong></td>
         <td width="100%">Returns all incoming result with 'MochaReader'. It should be used in queries with the possibility of more than one result.</td>
     </tr>
-    <tr>
-        <td><strong>ExecuteCommand()</strong></td>
-        <td width="100%">It should be used only in functional commands that do not return a value.</td>
-    </tr>
 </table>
