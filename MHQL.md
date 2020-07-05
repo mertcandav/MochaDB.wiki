@@ -104,15 +104,6 @@ Unlike the ``USE`` keyword, it is used to get content carriers, not content. It 
 
 <br>
 
-- ``REMOVE`` <br>
-It performs the deletion. It can only be used with the ``SELECT`` keyword.<br>
-It is written alone at the end of the command.<br>
-<b>Examples</b><br>
-```SELECT () REMOVE``` <br>
-```@SECTORS SELECT () REMOVE```
-
-<br>
-
 - ```ORDERBY``` <br>
 Reports that there will be data sorting, like ``ORDERBY`` command of SQL.<br>
 First the column index or name is given, then the order type. If the order type is not given, ``ASC`` is set by default.<br>
@@ -170,22 +161,6 @@ When written alone, it takes the rows from the first line to the highest number 
 # 
 
 ### Special
-
-- ```@``` <br>
-Specifies the target point of the command. If not specified, it is set to tables by default.<br>
-<b>Examples</b><br>
-```@TABLES USE *``` <br>
-```@SECTORS USE *``` <br>
-```@SECTORS USE Admin,Moderator```
-
-<br>
-
-- Multitags <br>
-You can target multiple areas with Multitag. However, you can only make multiple tags with the ``SELECT`` keyword.<br>
-<b>Examples</b><br>
-```@TABLES @SECTORS @STACKS SELECT ()```
-
-<br>
 
 - ```$``` <br>
 It is used in the functions of MUST conditions. It is also used to specify a temporary column only in TABLE mode. The marked columns are available throughout the query but are not found in the returned table as a result of the query.<br>
@@ -365,7 +340,6 @@ MUST
     Gender == "Female"
 ```
 ```java
-@TABLES
 USE * FROM Persons
 MUST $BETWEEN(3,18,45) AND 0(*.ale)
 ```
@@ -379,28 +353,21 @@ FROM Persons
 GROUPBY 0
 ```
 ```java
-@SECTORS
 USE *
 ```
 ```java
-@SECTORS
 USE *
 MUST 0(NumberKey.*)
 ORDERBY 0
 ```
 ```java
-@SECTORS
 SELECT (A.*)
 ```
 ```java
-@TABLES
-@STACKS
-@SECTORS
 SELECT ()
 REMOVE
 ```
 ```java
-@TABLES @STACKS @SECTORS
 SELECT ([A-Z])
 REMOVE
 ```
