@@ -63,10 +63,6 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Remove the table.</td>
     </tr>
     <tr>
-       <td><strong>REMOVESECTOR</strong>:SectorName</td>
-       <td width="100%">Remove the sector.</td>
-    </tr>
-    <tr>
        <td><strong>REMOVECOLUMN</strong>:TableName:ColumnName</td>
        <td width="100%">Remove the column.</td>
     </tr>
@@ -91,28 +87,12 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Set the column datatype by name..</td>
     </tr>
     <tr>
-       <td><strong>RENAMESECTOR</strong>:SectorName:NewName</td>
-       <td width="100%">Rename the sector.</td>
-    </tr>
-    <tr>
        <td><strong>CREATETABLE</strong>:Name</td>
        <td width="100%">Create new table.</td>
     </tr>
     <tr>
-       <td><strong>SETSECTORDATA</strong>:SectorName:NewData</td>
-       <td width="100%">Set the sector data.</td>
-    </tr>
-    <tr>
-       <td><strong>SETSECTORDESCRIPTION</strong>:SectorName:NewDescription</td>
-       <td width="100%">Set the sector description.</td>
-    </tr>
-    <tr>
        <td><strong>SETTABLEDESCRIPTION:</strong>TableName:Description</td>
        <td width="100%">Set the table description.</td>
-    </tr>
-    <tr>
-       <td><strong>ADDSECTOR</strong>:Name:Data:Description</td>
-       <td width="100%">Add new sector.</td>
     </tr>
     <tr>
        <td><strong>CREATECOLUMN</strong>:TableName:Name</td>
@@ -139,52 +119,8 @@ Commands that can be run only. they are not commands that return values.
        <td width="100%">Update data in column by index.</td>
     </tr>
     <tr>
-       <td><strong>CREATESTACK</strong>:Name</td>
-       <td width="100%">Add new empty stack.</td>
-    </tr>
-    <tr>
-       <td><strong>SETSTACKDESCRIPTION</strong>:StackName:Description</td>
-       <td width="100%">Set description of stack by name.</td>
-    </tr>
-    <tr>
-       <td><strong>REMOVESTACK</strong>:Name</td>
-       <td width="100%">Remove stack by name.</td>
-    </tr>
-    <tr>
-       <td><strong>RENAMESTACK</strong>:Name:NewName</td>
-       <td width="100%">Rename stack.</td>
-    </tr>
-    <tr>
-       <td><strong>RENAMESTACKITEM</strong>:StackName:NewName:Path</td>
-       <td width="100%">Rename stack item.</td>
-    </tr>
-    <tr>
-       <td><strong>CREATESTACKITEM</strong>:StackName:ItemName:Path</td>
-       <td width="100%">Add new empty stack item.</td>
-    </tr>
-    <tr>
-       <td><strong>REMOVESTACKITEM</strong>:StackName:Path</td>
-       <td width="100%">Remove stack item.</td>
-    </tr>
-    <tr>
-       <td><strong>SETSTACKITEMVALUE</strong>:StackName:Value:Path</td>
-       <td width="100%">Set value of stack item.</td>
-    </tr>
-    <tr>
-       <td><strong>SETSTACKITEMDESCRIPTION</strong>:StackName:Description:Path</td>
-       <td width="100%">Set description of stack item.</td>
-    </tr>
-    <tr>
        <td><strong>CLEARALL</strong></td>
-       <td width="100%">Remove all sectors, stacks, tables and others.</td>
-    </tr>
-    <tr>
-       <td><strong>CLEARSECTORS</strong></td>
-       <td width="100%">Remove all sectors.</td>
-    </tr>
-    <tr>
-       <td><strong>CLEARSTACKS</strong></td>
-       <td width="100%">Remove all stacks.</td>
+       <td width="100%">Remove all tables and others.</td>
     </tr>
     <tr>
        <td><strong>CLEARTABLES</strong></td>
@@ -193,18 +129,6 @@ Commands that can be run only. they are not commands that return values.
     <tr>
        <td><strong>REMOVETABLEATTRIBUTE</strong>:TableName:AttributeName</td>
        <td width="100%">Remove attribute from table by name.</td>
-    </tr>
-    <tr>
-       <td><strong>REMOVESECTORATTRIBUTE</strong>:SectorName:AttributeName</td>
-       <td width="100%">Remove attribute from sector by name.</td>
-    </tr>
-    <tr>
-       <td><strong>REMOVESTACKATTRIBUTE</strong>:StackName:AttributeName</td>
-       <td width="100%">Remove attribute from stack by name.</td>
-    </tr>
-    <tr>
-       <td><strong>REMOVESTACKITEMATTRIBUTE</strong>:StackName:Path:AttributeName</td>
-       <td width="100%">Remove attribute from stack item by name.</td>
     </tr>
     <tr>
        <td><strong>REMOVECOLUMNATTRIBUTE</strong>:TableName:ColumnName:AttributeName</td>
@@ -278,18 +202,6 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td width="100%">Returns true if table exists but return false if table not exists.</td>
     </tr>
     <tr>
-       <td><strong>EXISTSSECTOR</strong>:SectorName</td>
-       <td width="100%">Returns true if sector exists but return false if sector not exists.</td>
-    </tr>
-    <tr>
-       <td><strong>GETSECTORDATA</strong>:SectorName</td>
-       <td width="100%">Returns data of sector.</td>
-    </tr>
-    <tr>
-       <td><strong>GETSECTORDESCRIPTION</strong>:SectorName</td>
-       <td width="100%">Returns description of sector.</td>
-    </tr>
-    <tr>
        <td><strong>DATACOUNT</strong>:TableName:ColumnName</td>
        <td width="100%">Returns data count of column.</td>
     </tr>
@@ -314,32 +226,8 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td width="100%">Returns column description.</td>
     </tr>
     <tr>
-       <td><strong>GETSECTOR</strong>:Name</td>
-       <td width="100%">Returns sector by name.</td>
-    </tr>
-    <tr>
-       <td><strong>EXISTSTACK</strong>:Name</td>
-       <td width="100%">Returns true if stack exists but return false if stack not exists.</td>
-    </tr>
-    <tr>
-       <td><strong>EXISTSSTACKITEM</strong>:StackName:Path</td>
-       <td width="100%">Returns whether there is a stack item with the specified path.</td>
-    </tr>
-    <tr>
        <td><strong>EXISTSLOG</strong>:id</td>
        <td width="100%">Returns whether there is a log with the specified id.</td>
-    </tr>
-    <tr>
-       <td><strong>GETSTACKITEMVALUE</strong>:StackName:Path</td>
-       <td width="100%">Returns value of stack item.</td>
-    </tr>
-    <tr>
-       <td><strong>GETSTACKDESCRIPTION</strong>:StackName:Description</td>
-       <td width="100%">Returns description of stack by name.</td>
-    </tr>
-    <tr>
-       <td><strong>GETSTACKITEMDESCRIPTION</strong>:StackName:Path</td>
-       <td width="100%">Returns description of stack item.</td>
     </tr>
     <tr>
        <td><strong>GETDATA</strong>:TableName:ColumnName:DataIndex</td>
@@ -350,36 +238,12 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td width="100%">Returns attributes from table.</td>
     </tr>
     <tr>
-       <td><strong>GETSECTORATTRIBUTES</strong>:SectorName</td>
-       <td width="100%">Returns attributes from sector.</td>
-    </tr>
-    <tr>
-       <td><strong>GETSTACKATTRIBUTES</strong>:StackName</td>
-       <td width="100%">Returns attributes from stack.</td>
-    </tr>
-    <tr>
-       <td><strong>GETSTACKITEMATTRIBUTES</strong>:StackName:Path</td>
-       <td width="100%">Returns attributes from stack item.</td>
-    </tr>
-    <tr>
        <td><strong>GETCOLUMNATTRIBUTES</strong>:TableName:ColumnName</td>
        <td width="100%">Returns attributes from column.</td>
     </tr>
     <tr>
        <td><strong>GETTABLEATTRIBUTE</strong>:TableName:AttributeName</td>
        <td width="100%">Returns attribute from table by name.</td>
-    </tr>
-    <tr>
-       <td><strong>GETSECTORATTRIBUTE</strong>:SectorName:AttributeName</td>
-       <td width="100%">Returns attribute from sector by name.</td>
-    </tr>
-    <tr>
-       <td><strong>GETSTACKATTRIBUTE</strong>:StackName:AttributeName</td>
-       <td width="100%">Returns attribute from stack by name.</td>
-    </tr>
-    <tr>
-       <td><strong>GETSTACKITEMATTRIBUTE</strong>:StackName:Path:AttributeName</td>
-       <td width="100%">Returns attribute from stack item by name.</td>
     </tr>
     <tr>
        <td><strong>GETCOLUMNATTRIBUTE</strong>:TableName:ColumnName:AttributeName</td>
@@ -394,10 +258,6 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td width="100%">Remove the table and returns result.</td>
     </tr>
     <tr>
-       <td><strong>#REMOVESECTOR</strong>:SectorName</td>
-       <td width="100%">Remove the sector and returns result.</td>
-    </tr>
-    <tr>
        <td><strong>#REMOVECOLUMN</strong>:TableName:ColumnName</td>
        <td width="100%">Remove the column and returns result.</td>
     </tr>
@@ -406,28 +266,8 @@ They are commands that return a value. They are returned as "object", Dynamic co
        <td width="100%">Remove the row and returns result.</td>
     </tr>
     <tr>
-       <td><strong>#REMOVESTACKITEM</strong>:StackName:Path</td>
-       <td width="100%">Remove stack item and returns result.</td>
-    </tr>
-    <tr>
-       <td><strong>#REMOVESTACK</strong>:Name</td>
-       <td width="100%">Remove stack by name and returns result.</td>
-    </tr>
-    <tr>
        <td><strong>#REMOVETABLEATTRIBUTE</strong>:TableName:AttributeName</td>
        <td width="100%">Remove attribute from table by name and returns result.</td>
-    </tr>
-    <tr>
-       <td><strong>#REMOVESECTORATTRIBUTE</strong>:SectorName:AttributeName</td>
-       <td width="100%">Remove attribute from sector by name and returns result.</td>
-    </tr>
-    <tr>
-       <td><strong>#REMOVESTACKATTRIBUTE</strong>:StackName:AttributeName</td>
-       <td width="100%">Remove attribute from stack by name and returns result.</td>
-    </tr>
-    <tr>
-       <td><strong>#REMOVESTACKITEMATTRIBUTE</strong>:StackName:Path:AttributeName</td>
-       <td width="100%">Remove attribute from stack item by name and returns result.</td>
     </tr>
     <tr>
        <td><strong>#REMOVECOLUMNATTRIBUTE</strong>:TableName:ColumnName:AttributeName</td>
