@@ -151,12 +151,35 @@ After writing column index or name is given.<br>
 
 <br>
 
+- ```SUBCOL``` <br>
+When written alone, it takes the columns from the first column to the highest number given. When two values ​​are specified, it starts from the first value and takes the column as many as the second value. Returns 0 column if greater than the starting number of columns.<br>
+<b>Examples</b><br>
+```USE Persons SUBCOL 100``` - It starts from the first column and takes the first 100 columns. <br>
+```USE Persons SUBCOL 10, 5``` - It starts at column 10 and takes the next 5 column after column 10.
+
+<br>
+
+- ```DELCOL``` <br>
+When written alone, it deletes the columns from the first line to the highest number given. When two values ​​are specified, it starts from the first value and deletes the column as many as the second value.<br>
+<b>Examples</b><br>
+```USE Persons DELCOL 100``` - Deletes the first 100 column and returns the rest. <br>
+```USE Persons DELCOL 10, 5``` - It starts at column 10 and deleted the next 5 column after column 10.
+
+<br>
 
 - ```SUBROW``` <br>
 When written alone, it takes the rows from the first line to the highest number given. When two values ​​are specified, it starts from the first value and takes the row as many as the second value. Returns 0 rows if greater than the starting number of rows.<br>
 <b>Examples</b><br>
 ```USE Persons SUBROW 100``` - It starts from the first line and takes the first 100 lines. <br>
 ```USE Persons SUBROW 10, 5``` - It starts at line 10 and takes the next 5 lines after line 10.
+
+<br>
+
+- ```DELROW``` <br>
+When written alone, it deletes the rows from the first line to the highest number given. When two values ​​are specified, it starts from the first value and deletes the row as many as the second value.<br>
+<b>Examples</b><br>
+```USE Persons DELROW 100``` - Deletes the first 100 lines and returns the rest. <br>
+```USE Persons DELROW 10, 5``` - It starts at line 10 and deleted the next 5 lines after line 10.
 
 # 
 
